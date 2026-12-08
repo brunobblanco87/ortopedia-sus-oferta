@@ -1,0 +1,44 @@
+ Produção Ambulatorial do SUS - Brasil - por local de atendimento
+Qtd.aprovada por UF e Grupo procedimento
+Profissional - CBO: 223146 Medico ortopedista e traumatologista, 225270 Medico ortopedista e traumatologista
+Período:2019
+"UF";"01 Acoes de promocao e prevencao em saude";"02 Procedimentos com finalidade diagnostica";"03 Procedimentos clinicos";"04 Procedimentos cirurgicos";"05 Transplantes de orgaos, tecidos e celulas";"06 Medicamentos";"07 Orteses, proteses e materiais especiais";"08 Acoes complementares da atencao a saude";"Total"
+"11 Rondônia";19;162813;284484;5493;-;-;3626;1001;457436
+"12 Acre";-;8705;44300;4691;-;-;1326;-;59022
+"13 Amazonas";432;47107;258694;6961;-;-;-;-;313194
+"14 Roraima";-;1;43997;108;-;-;-;115219;159325
+"15 Pará";897;160515;409227;5261;-;29;1119;7951;584999
+"16 Amapá";-;-;36028;-;-;-;3;-;36031
+"17 Tocantins";-;14012;75193;1595;-;-;3;32;90835
+"21 Maranhão";35;266584;656662;17122;-;-;1028;75077;1016508
+"22 Piauí";-;68925;190197;8867;-;-;5403;-;273392
+"23 Ceará";1;79602;575493;12611;-;-;1131;2;668840
+"24 Rio Grande do Norte";-;44533;185726;1732;-;-;-;-;231991
+"25 Paraíba";50;71898;330360;5029;-;-;58;-;407395
+"26 Pernambuco";363;357916;1069810;37054;-;-;17600;-;1482743
+"27 Alagoas";-;23393;228797;32285;-;-;924;778;286177
+"28 Sergipe";-;22595;112811;1008;-;-;-;-;136414
+"29 Bahia";-;410402;1619458;56228;-;-;5541;1064;2092693
+"31 Minas Gerais";131;385624;2054432;45478;-;-;16009;10879;2512553
+"32 Espírito Santo";-;19365;475543;8325;-;-;841;6643;510717
+"33 Rio de Janeiro";8911;443726;1938507;31964;-;-;13260;91670;2528038
+"35 São Paulo";34;1075829;7049366;85842;3;-;10457;226997;8448528
+"41 Paraná";5;101374;1015681;24117;-;-;15539;-;1156716
+"42 Santa Catarina";-;4414;639483;15802;-;-;341;86698;746738
+"43 Rio Grande do Sul";9;128399;1010420;32288;-;-;5483;-;1176599
+"50 Mato Grosso do Sul";-;50045;291921;13723;-;-;-;4544;360233
+"51 Mato Grosso";-;83730;257438;5083;-;-;50;16170;362471
+"52 Goiás";436;230971;774784;11069;-;-;2069;1680;1021009
+"53 Distrito Federal";143;66316;622966;497;-;-;3884;-;693806
+"Total";11466;4328794;22251778;470233;3;29;105695;646405;27814403
+ Fonte: Ministério da Saúde - Sistema de Informações Ambulatoriais do SUS (SIA/SUS)
+ Notas:
+ 
+ Dados referentes aos últimos seis meses, sujeitos a  atualização.
+ A partir do processamento de junho de 2012, houve mudança na classificação da natureza e esfera dos estabelecimentos. Com isso, temos que:
+      
+      Até maio de 2012 estas informações estão disponíveis como "Natureza" e "Esfera Administrativa".
+      De junho de 2012 a outubro de 2015, estão disponíveis tanto como "Natureza" e "Esfera Administrativa", como "Natureza Jurídica" e "Esfera Jurídica".
+      A partir de novembro de 2015, estão disponíveis como "Natureza Jurídica" e "Esfera Jurídica".
+      
+ 

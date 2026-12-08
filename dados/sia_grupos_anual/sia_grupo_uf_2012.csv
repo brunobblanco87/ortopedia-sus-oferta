@@ -1,0 +1,44 @@
+ Produção Ambulatorial do SUS - Brasil - por local de atendimento
+Qtd.aprovada por UF e Grupo procedimento
+Profissional - CBO: 223146 Medico ortopedista e traumatologista, 225270 Medico ortopedista e traumatologista
+Período:2012
+"UF";"01 Acoes de promocao e prevencao em saude";"02 Procedimentos com finalidade diagnostica";"03 Procedimentos clinicos";"04 Procedimentos cirurgicos";"07 Orteses, proteses e materiais especiais";"08 Acoes complementares da atencao a saude";"Total"
+"11 Rondônia";-;96183;578433;1512;4731;-;680859
+"12 Acre";-;5;109860;3360;2163;-;115388
+"13 Amazonas";-;122703;371774;9679;3850;-;508006
+"14 Roraima";-;-;52370;20;-;86565;138955
+"15 Pará";3533;154775;542157;22608;644;-;723717
+"16 Amapá";-;1507;15542;-;15;-;17064
+"17 Tocantins";-;28305;101952;622;836;-;131715
+"21 Maranhão";-;154794;650918;35118;639;26;841495
+"22 Piauí";-;28456;182114;14123;10506;-;235199
+"23 Ceará";10;107686;557505;20689;1944;-;687834
+"24 Rio Grande do Norte";-;50256;213136;1874;-;-;265266
+"25 Paraíba";-;61244;382893;16683;676;-;461496
+"26 Pernambuco";17;324298;1091133;21681;5316;159;1442604
+"27 Alagoas";-;46277;531826;44925;2105;-;625133
+"28 Sergipe";-;6713;69561;496;-;-;76770
+"29 Bahia";6;241240;2334966;173840;5854;7649;2763555
+"31 Minas Gerais";33;320743;1885401;46394;9663;138270;2400504
+"32 Espírito Santo";6;42045;637794;10056;2;674;690577
+"33 Rio de Janeiro";152;220987;2154582;50220;7760;14071;2447772
+"35 São Paulo";74;498838;7487091;94414;16364;36613;8133394
+"41 Paraná";61;118893;943621;20616;12657;-;1095848
+"42 Santa Catarina";6;1614;517121;16784;885;32750;569160
+"43 Rio Grande do Sul";17;42559;1537686;61785;4935;-;1646982
+"50 Mato Grosso do Sul";1;41465;293416;2555;728;-;338165
+"51 Mato Grosso";2;196499;286068;7089;2194;31338;523190
+"52 Goiás";-;85204;618534;9830;2;36223;749793
+"53 Distrito Federal";-;1203;748621;1148;2960;-;753932
+"Total";3918;2994492;24896075;688121;97429;384338;29064373
+ Fonte: Ministério da Saúde - Sistema de Informações Ambulatoriais do SUS (SIA/SUS)
+ Notas:
+ 
+ Dados referentes aos últimos seis meses, sujeitos a  atualização.
+ A partir do processamento de junho de 2012, houve mudança na classificação da natureza e esfera dos estabelecimentos. Com isso, temos que:
+      
+      Até maio de 2012 estas informações estão disponíveis como "Natureza" e "Esfera Administrativa".
+      De junho de 2012 a outubro de 2015, estão disponíveis tanto como "Natureza" e "Esfera Administrativa", como "Natureza Jurídica" e "Esfera Jurídica".
+      A partir de novembro de 2015, estão disponíveis como "Natureza Jurídica" e "Esfera Jurídica".
+      
+ 

@@ -1,0 +1,2011 @@
+cid10,descricao,capitulo,ortopedico
+A00,Cólera,I,não
+A01,Febres tifóide e paratifóide,I,não
+A02,Outras infecções por Salmonella,I,não
+A03,Shiguelose,I,não
+A04,Outras infecções intestinais bacterianas,I,não
+A05,Outras intoxicações alimentares bacterianas,I,não
+A06,Amebíase,I,não
+A07,Outras doenças intestinais por protozoários,I,não
+A08,"Infecções intestinais virais, outras e as não especificadas",I,não
+A09,Diarréia e gastroenterite de origem infecciosa presumível,I,não
+A15,"Tuberculose respiratória, com confirmação bacteriológica e histológica",I,não
+A16,"Tuberculose das vias respiratórias, sem confirmação bacteriológica ou histológica",I,não
+A17,Tuberculose do sistema nervoso,I,não
+A18,Tuberculose de outros órgãos,I,não
+A19,Tuberculose de outros órgãosl,I,não
+A20,Peste,I,não
+A21,Peste,,não
+A22,Carbúnculo,I,não
+A23,Brucelose,I,não
+A24,Mormo e melioidose,I,não
+A25,Febres transmitidas por mordedura de rato,I,não
+A26,Erisipelóide,I,não
+A27,Leptospirose,I,não
+A28,Outras doenças bacterianas zoonóticas não classificadas em outra parte,I,não
+A30,Hanseníase [doença de Hansen] [lepra],I,não
+A31,Infecções devidas a outras micobactérias,I,não
+A32,Listeriose [listeríase],I,não
+A33,Tétano do recém-nascido [neonatal],I,não
+A34,Tétano obstétrico,I,não
+A35,Outros tipos de tétano,I,não
+A36,Outros tipos de tétano,,não
+A37,Coqueluche,I,não
+A38,Coqueluche,,não
+A39,Infecção meningogócica,I,não
+A40,Septicemia estreptocócica,I,não
+A41,Outras septicemias,I,não
+A42,Actinomicose,I,não
+A43,Nocardiose,I,não
+A44,Bartonelose,I,não
+A46,Erisipela,I,não
+A48,Outras doenças bacterianas não classificadas em outra parte,I,não
+A49,Infecção bacteriana de local não especificado,I,não
+A50,Sífilis congênita,I,não
+A51,Sífilis precoce,I,não
+A52,Sífilis tardia,I,não
+A53,Outras formas e as não especificadas da sífilis,I,não
+A54,Infecção gonocócica,I,não
+A55,Linfogranuloma (venéreo) por clamídia,I,não
+A56,Outras infecções causadas por clamídias transmitidas por via sexual,I,não
+A57,Outras infecções causadas por clamídias transmitidas por via sexual,,não
+A58,Granuloma inguinal,I,não
+A59,Granuloma inguinal,,não
+A60,Infecções anogenitais pelo vírus do herpes [herpes simples],I,não
+A63,"Outras doenças de transmissão predominantemente sexual, não classificadas em outra parte",I,não
+A64,"Doenças sexualmente transmitidas, não especificadas",I,não
+A65,Sífilis não-venérea,I,não
+A66,Bouba,I,não
+A67,Pinta [carate],I,não
+A68,Febres recorrentes [Borrelioses],I,não
+A69,Outras infecções por espiroquetas,I,não
+A70,Infecções causadas por Clamídia psittaci,I,não
+A71,Infecções causadas por Clamídia psittaci,,não
+A74,Outras doenças causadas por Clamídias,I,não
+A75,Outras doenças causadas por Clamídias,,não
+A77,Febre maculosa [rickettsioses transmitidas por carrapatos],I,não
+A78,Febre Q,I,não
+A79,Febre Q,,não
+A80,Poliomielite aguda,I,não
+A81,Infecções por vírus atípico do sistema nervoso central,I,não
+A82,Raiva,I,não
+A83,Encefalite por vírus transmitidos por mosquitos,I,não
+A84,Encefalite por vírus transmitidos por mosquitos,,não
+A85,"Outras encefalites virais, não classificadas em outra parte",I,não
+A86,"Encefalite viral, não especificada",I,não
+A87,Meningite viral,I,não
+A88,Outras infecções virais do sistema nervoso central não classificadas em outra parte,I,não
+A89,Infecções virais não especificadas do sistema nervoso central,I,não
+A90,Dengue [dengue clássico],I,não
+A91,Febre hemorrágica devida ao vírus do dengue,I,não
+A92,Outras febres virais transmitidas por mosquitos,I,não
+A93,Outras febres por vírus transmitidas por artrópodes não classificadas em outra parte,I,não
+A94,"Febre viral transmitida por artrópodes, não especificada",I,não
+A95,Febre amarela,I,não
+A96,Febre hemorrágica por arenavírus,I,não
+A98,"Outras febres hemorrágicas por vírus, não classificadas em outra parte",I,não
+A99,Febres hemorrágicas virais não especificadas,I,não
+B00,Infecções pelo vírus do herpes [herpes simples],I,não
+B01,Varicela,I,não
+B02,Herpes zoster [Zona],I,não
+B03,Varíola,I,não
+B04,Varíola dos macacos [Monkeypox],I,não
+B05,Sarampo,I,não
+B06,Rubéola,I,não
+B07,Verrugas de origem viral,I,não
+B08,"Outras infecções virais caracterizadas por lesões da pele e das membranas mucosas, não classificadas em outra parte",I,não
+B09,Infecção viral não especificada caracterizada por lesões da pele e membranas mucosas,I,não
+B15,Hepatite aguda A,I,não
+B16,Hepatite aguda B,I,não
+B17,Outras hepatites virais agudas,I,não
+B18,Hepatite viral crônica,I,não
+B19,Hepatite viral não especificada,I,não
+B20,"Doença pelo vírus da imunodeficiência humana [HIV], resultando em doenças infecciosas e parasitárias",I,não
+B21,"Doença pelo vírus da imunodeficiência humana [HIV], resultando em neoplasias malignas",I,não
+B22,Doença pelo vírus da imunodeficiência humana [HIV] resultando em outras doenças especificadas,I,não
+B23,Doença pelo vírus da imunodeficiência humana [HIV] resultando em outras doenças,I,não
+B24,Doença pelo vírus da imunodeficiência humana [HIV] não especificada,I,não
+B25,Doença por citomegalovírus,I,não
+B26,Caxumba [Parotidite epidêmica],I,não
+B27,Mononucleose infecciosa,I,não
+B30,Conjuntivite viral,I,não
+B33,Outras doenças por vírus não classificada em outra parte,I,não
+B34,"Doenças por vírus, de localização não especificada",I,não
+B35,Dermatofitose,I,não
+B36,Outras micoses superficiais,I,não
+B37,Candidíase,I,não
+B38,Coccidioidomicose,I,não
+B39,Histoplasmose,I,não
+B40,Blastomicose,I,não
+B41,Paracoccidioidomicose,I,não
+B42,Esporotricose,I,não
+B43,Cromomicose e abscesso feomicótico,I,não
+B44,Aspergilose,I,não
+B45,Criptococose,I,não
+B46,Zigomicose,I,não
+B47,Micetoma,I,não
+B48,"Outras micoses, não classificadas em outra parte",I,não
+B49,Micose não especificada,I,não
+B50,Micose não especificada,,não
+B51,Malária por Plasmodium vivax,I,não
+B52,Malária por Plasmodium vivax,,não
+B53,Malária por Plasmodium vivax,,não
+B54,Malária não especificada,I,não
+B55,Leishmaniose,I,não
+B56,Tripanossomíase africana,I,não
+B57,Doença de Chagas,I,não
+B58,Toxoplasmose,I,não
+B59,Pneumocistose,I,não
+B60,"Outras doenças devidas a protozoários, não classificadas em outra parte",I,não
+B64,"Outras doenças devidas a protozoários, não classificadas em outra parte",,não
+B65,Esquistossomose [bilharziose] [Schistosomíase],I,não
+B66,Esquistossomose [bilharziose] [Schistosomíase],,não
+B67,Equinococose,I,não
+B68,Equinococose,,não
+B69,Cisticercose,I,não
+B70,Cisticercose,,não
+B71,Cisticercose,,não
+B72,Cisticercose,,não
+B73,Cisticercose,,não
+B74,Filariose,I,não
+B75,Filariose,,não
+B76,Ancilostomíase,I,não
+B77,Ascaridíase,I,não
+B78,Estrongiloidíase,I,não
+B79,Estrongiloidíase,,não
+B80,Estrongiloidíase,,não
+B81,"Outras helmintíases intestinais, não classificadas em outra parte",I,não
+B82,Parasitose intestinal não especificada,I,não
+B83,Outras helmintíases,I,não
+B85,Pediculose e ftiríase,I,não
+B86,Escabiose [sarna],I,não
+B87,Miíase,I,não
+B88,Outras infestações,I,não
+B89,Doença parasitária não especificada,I,não
+B90,Seqüelas de tuberculose,I,não
+B91,Seqüelas de poliomielite,I,não
+B92,Seqüelas de hanseníase [lepra],I,não
+B94,Seqüelas de outras doenças infecciosas e parasitárias e das não especificadas,I,não
+B95,Estreptococos e estafilococos como causa de doenças classificadas em outros capítulos,I,não
+B96,"Outros agentes bacterianos, como causa de doenças classificadas em outros capítulos",I,não
+B97,Vírus como causa de doenças classificadas em outros capítulos,I,não
+B99,"Doenças infecciosas, outras e as não especificadas",I,não
+C00,Neoplasia maligna do lábio,II,não
+C01,Neoplasia maligna da base da língua,II,não
+C02,Neoplasia maligna de outras partes e de partes não especificadas da língua,II,não
+C03,Neoplasia maligna da gengiva,II,não
+C04,Neoplasia maligna do assoalho da boca,II,não
+C05,Neoplasia maligna do pálato,II,não
+C06,Neoplasia maligna de outras partes e de partes não especificadas da boca,II,não
+C07,Neoplasia maligna da glândula parótida,II,não
+C08,Neoplasia maligna de outras glândulas salivares maiores e as não especificadas,II,não
+C09,Neoplasia maligna da amígdala,II,não
+C10,Neoplasia maligna da orofaringe,II,não
+C11,Neoplasia maligna da nasofaringe,II,não
+C12,Neoplasia maligna do seio piriforme,II,não
+C13,Neoplasia maligna da hipofaringe,II,não
+C14,"Neoplasia maligna de outras localizações e de localizações mal definida, do lábio, cavidade oral e faringe",II,não
+C15,Neoplasia maligna do esôfago,II,não
+C16,Neoplasia maligna do estômago,II,não
+C17,Neoplasia maligna do intestino delgado,II,não
+C18,Neoplasia maligna do cólon,II,não
+C19,Neoplasia maligna da junção retossigmóide,II,não
+C20,Neoplasia maligna do reto,II,não
+C21,Neoplasia maligna do ânus e do canal anal,II,não
+C22,Neoplasia maligna do fígado e das vias biliares intra-hepáticas,II,não
+C23,Neoplasia maligna da vesícula biliar,II,não
+C24,"Neoplasia maligna de outras partes, e de partes não especificadas das vias biliares",II,não
+C25,Neoplasia maligna do pâncreas,II,não
+C26,Neoplasia maligna de outros órgãos digestivos e de localizações mal definidas no aparelho digestivo,II,não
+C30,Neoplasia maligna da cavidade nasal e do ouvido médio,II,não
+C31,Neoplasia maligna dos seios da face,II,não
+C32,Neoplasia maligna da laringe,II,não
+C33,Neoplasia maligna da traquéia,II,não
+C34,Neoplasia maligna dos brônquios e dos pulmões,II,não
+C37,Neoplasia maligna do timo,II,não
+C38,"Neoplasia maligna do coração, mediastino e pleura",II,não
+C39,Neoplasia maligna de outras localizações e de localizações mal definidas do aparelho respiratório e dos órgãos intratorácicos,II,não
+C40,Neoplasia maligna dos ossos e cartilagens articulares dos membros,II,sim
+C41,Neoplasia maligna dos ossos e das cartilagens articulares de outras localizações e de localizações não especificadas,II,sim
+C43,Melanoma maligno da pele,II,não
+C44,Outras neoplasias malignas da pele,II,não
+C45,Mesotelioma,II,não
+C46,Sarcoma de Kaposi,II,não
+C47,Neoplasia maligna dos nervos periféricos e do sistema nervoso autônomo,II,não
+C48,Neoplasia maligna dos tecidos moles do retroperitônio e do peritônio,II,não
+C49,Neoplasia maligna do tecido conjuntivo e de outros tecidos moles,II,não
+C50,Neoplasia maligna da mama,II,não
+C51,Neoplasia maligna da vulva,II,não
+C52,Neoplasia maligna da vagina,II,não
+C53,Neoplasia maligna do colo do útero,II,não
+C54,Neoplasia maligna do corpo do útero,II,não
+C55,"Neoplasia maligna do útero, porção não especificada",II,não
+C56,Neoplasia maligna do ovário,II,não
+C57,Neoplasia maligna de outros órgãos genitais femininos e dos não especificados,II,não
+C58,Neoplasia maligna da placenta,II,não
+C60,Neoplasia maligna do pênis,II,não
+C61,Neoplasia maligna da próstata,II,não
+C62,Neoplasia maligna dos testículos,II,não
+C63,Neoplasia maligna de outros órgãos genitais masculinos e dos não especificados,II,não
+C64,"Neoplasia maligna do rim, exceto pelve renal",II,não
+C65,Neoplasia maligna da pelve renal,II,não
+C66,Neoplasia maligna dos ureteres,II,não
+C67,Neoplasia maligna da bexiga,II,não
+C68,Neoplasia maligna de outros órgãos urinários e dos não especificados,II,não
+C69,Neoplasia maligna do olho e anexos,II,não
+C70,Neoplasia maligna das meninges,II,não
+C71,Neoplasia maligna do encéfalo,II,não
+C72,"Neoplasia maligna da medula espinhal, dos nervos cranianos e de outras partes do sistema nervoso central",II,não
+C73,Neoplasia maligna da glândula tireóide,II,não
+C74,Neoplasia maligna da glândula supra-renal,II,não
+C75,Neoplasia maligna de outras glândulas endócrinas e de estruturas relacionadas,II,não
+C76,Neoplasia maligna de outras localizações e de localizações mal definidas,II,não
+C77,Neoplasia maligna secundária e não especificada dos gânglios linfáticos,II,não
+C78,Neoplasia maligna secundária dos órgãos respiratórios e digestivos,II,não
+C79,Neoplasia maligna secundária de outras localizações,II,não
+C80,"Neoplasia maligna, sem especificação de localização",II,não
+C81,Doença de Hodgkin,II,não
+C82,"Linfoma não-Hodgkin, folicular (nodular)",II,não
+C83,Linfoma não-Hodgkin difuso,II,não
+C84,Linfomas de células T cutâneas e periféricas,II,não
+C85,Linfoma não-Hodgkin de outros tipos e de tipo não especificado,II,não
+C88,Doenças imunoproliferativas malignas,II,não
+C90,Mieloma múltiplo e neoplasias malignas de plasmócitos,II,não
+C91,Leucemia linfóide,II,não
+C92,Leucemia mielóide,II,não
+C93,Leucemia monocítica,II,não
+C94,Outras leucemias de células de tipo especificado,II,não
+C95,Leucemia de tipo celular não especificado,II,não
+C96,"Outras neoplasias malignas e as não especificadas dos tecidos linfático, hematopoético e tecidos correlatos",II,não
+C97,Neoplasias malignas de localizações múltiplas independentes (primárias),II,não
+D00,"Carcinoma in situ da cavidade oral, do esôfago e do estômago",II,não
+D01,Carcinoma in situ de outros órgãos digestivos,II,não
+D02,Carcinoma in situ do ouvido médio e do aparelho respiratório,II,não
+D03,Melanoma in situ,II,não
+D04,Carcinoma in situ da pele,II,não
+D05,Carcinoma in situ da mama,II,não
+D06,Carcinoma in situ do colo do útero (cérvix),II,não
+D07,Carcinoma in situ de outros órgãos genitais e dos não especificados,II,não
+D09,Carcinoma in situ de outras localizações e das não especificadas,II,não
+D10,Neoplasia benigna da boca e da faringe,II,não
+D11,Neoplasia benigna de glândulas salivares maiores,II,não
+D12,"Neoplasia benigna do cólon, reto, canal anal e ânus",II,não
+D13,Neoplasia benigna de outras partes e de partes mal definidas do aparelho digestivo,II,não
+D14,Neoplasia benigna do ouvido médio e do aparelho respiratório,II,não
+D15,Neoplasia benigna de outros órgãos intratorácicos e dos não especificados,II,não
+D16,Neoplasia benigna de osso e de cartilagem articular,II,sim
+D17,Neoplasia lipomatosa benigna,II,não
+D18,Hemangioma e linfangioma de qualquer localização,II,não
+D19,Neoplasia benigna de tecido mesotelial,II,não
+D20,Neoplasia benigna de tecido mole do retroperitônio e do peritônio,II,não
+D21,Outras neoplasias benignas do tecido conjuntivo e de outros tecidos moles,II,não
+D22,Nevos melanocíticos,II,não
+D23,Outras neoplasias benignas da pele,II,não
+D24,Neoplasia benigna da mama,II,não
+D25,Leiomioma do útero,II,não
+D26,Outras neoplasias benignas do útero,II,não
+D27,Neoplasia benigna do ovário,II,não
+D28,Neoplasia benigna de outros órgãos genitais femininos e de órgãos não especificados,II,não
+D29,Neoplasia benigna dos órgãos genitais masculinos,II,não
+D30,Neoplasia benigna dos órgãos urinários,II,não
+D31,Neoplasia benigna do olho e anexos,II,não
+D32,Neoplasia benigna das meninges,II,não
+D33,Neoplasia benigna do encéfalo e de outras partes do sistema nervoso central,II,não
+D34,Neoplasia benigna da glândula tireóide,II,não
+D35,Neoplasia benigna de outras glândulas endócrinas e das não especificadas,II,não
+D36,Neoplasia benigna de outras localizações e de localizações não especificadas,II,não
+D37,Neoplasia de comportamento incerto ou desconhecido da cavidade oral e dos órgãos digestivos,II,não
+D38,Neoplasia de comportamento incerto ou desconhecido do ouvido médio e dos órgãos respiratórios e intratorácicos,II,não
+D39,Neoplasia de comportamento incerto ou desconhecido dos órgãos genitais femininos,II,não
+D40,Neoplasia de comportamento incerto ou desconhecido dos órgãos genitais masculinos,II,não
+D41,Neoplasia de comportamento incerto ou desconhecido dos órgãos urinários,II,não
+D42,Neoplasia de comportamento incerto ou desconhecido das meninges,II,não
+D43,Neoplasia de comportamento incerto ou desconhecido do encéfalo e do sistema nervoso central,II,não
+D44,Neoplasia de comportamento incerto ou desconhecido das glândulas endócrinas,II,não
+D45,Policitemia vera,II,não
+D46,Síndromes mielodisplásicas,II,não
+D47,,II,não
+D48,,II,não
+D50,Anemia por deficiência de ferro,III,não
+D51,Anemia por deficiência de vitamina B12,III,não
+D52,Anemia por deficiência de folato,III,não
+D53,Outras anemias nutricionais,III,não
+D55,Anemia devida a transtornos enzimáticos,III,não
+D56,Talassemia,III,não
+D57,Transtornos falciformes,III,não
+D58,Outras anemias hemolíticas hereditárias,III,não
+D59,Anemia hemolítica adquirida,III,não
+D60,"Aplasia pura da série vermelha, adquirida [eritroblastopenia]",III,não
+D61,Outras anemias aplásticas,III,não
+D62,Anemia aguda pós-hemorrágica,III,não
+D63,Anemia em doenças crônicas classificadas em outra parte,III,não
+D64,Outras anemias,III,não
+D65,Coagulação intravascular disseminada [síndrome de desfibrinação],III,não
+D66,Deficiência hereditária do fator VIII,III,não
+D67,Deficiência hereditária do fator IX,III,não
+D68,Outros defeitos da coagulação,III,não
+D69,Púrpura e outras afecções hemorrágicas,III,não
+D70,Agranulocitose,III,não
+D71,Transtornos funcionais dos neutrófilos polimorfonucleares,III,não
+D72,Outros transtornos dos glóbulos brancos,III,não
+D73,Doenças do baço,III,não
+D74,Metemoglobinemia,III,não
+D75,Outras doenças do sangue e dos órgãos hematopoéticos,III,não
+D76,Algumas doenças que envolvem o tecido linforreticular e o sistema reticulohistiocítico,III,não
+D77,Outros transtornos do sangue e dos órgãos hematopoéticos em doenças classificadas em outra parte,III,não
+D80,Imunodeficiência com predominância de defeitos de anticorpos,III,não
+D81,Deficiências imunitárias combinadas,III,não
+D82,"Imunodeficiência associada com outros defeitos ""major""",III,não
+D83,Imunodeficiência comum variável,III,não
+D84,Outras imunodeficiências,III,não
+D86,,III,não
+D89,,III,não
+E00,,,não
+E01,"Transtornos tireoidianos e afecções associadas, relacionados à deficiência de iodo",IV,não
+E02,Hipotireoidismo subclínico por deficiência de iodo,IV,não
+E03,Outros hipotireoidismos,IV,não
+E04,Outros bócios não-tóxicos,IV,não
+E05,Tireotoxicose [hipertireoidismo],IV,não
+E06,Tireoidite,IV,não
+E07,Outros transtornos da tireóide,IV,não
+E10,Diabetes mellitus insulino-dependente,IV,não
+E11,Diabetes mellitus não-insulino-dependente,IV,não
+E12,Diabetes mellitus relacionado com a desnutrição,IV,não
+E13,Outros tipos especificados de diabetes mellitus,IV,não
+E14,Diabetes mellitus não especificado,IV,não
+E15,Coma hipoglicêmico não-diabético,IV,não
+E16,Outros transtornos da secreção pancreática interna,IV,não
+E20,Hipoparatireoidismo,IV,não
+E21,Hiperparatireoidismo e outros transtornos da glândula paratireóide,IV,não
+E22,Hiperfunção da hipófise,IV,não
+E23,Hipofunção e outros transtornos da hipófise,IV,não
+E24,Síndrome de Cushing,IV,não
+E25,Transtornos adrenogenitais,IV,não
+E26,Hiperaldosteronismo,IV,não
+E27,Outros transtornos da glândula supra-renal,IV,não
+E28,Disfunção ovariana,IV,não
+E29,Disfunção testicular,IV,não
+E30,Transtornos da puberdade não classificados em outra parte,IV,não
+E31,Disfunção poliglandular,IV,não
+E32,Doenças do timo,IV,não
+E34,Outros transtornos endócrinos,IV,não
+E35,Transtornos das glândulas endócrinas em doenças classificadas em outra parte,IV,não
+E40,Transtornos das glândulas endócrinas em doenças classificadas em outra parte,,não
+E41,Marasmo nutricional,IV,não
+E42,Kwashiorkor marasmático,IV,não
+E43,Desnutrição protéico-calórica grave não especificada,IV,não
+E44,Desnutrição protéico-calórica de graus moderado e leve,IV,não
+E45,Desnutrição protéico-calórica de graus moderado e leve,,não
+E46,Desnutrição protéico-calórica não especificada,IV,não
+E50,Desnutrição protéico-calórica não especificada,,não
+E51,Deficiência de tiamina,IV,não
+E52,Deficiência de niacina [pelagra],IV,não
+E53,Deficiência de outras vitaminas do grupo B,IV,não
+E54,Deficiência de ácido ascórbico,IV,não
+E55,Deficiência de vitamina D,IV,não
+E56,Outras deficiências vitamínicas,IV,não
+E58,Outras deficiências vitamínicas,,não
+E59,Outras deficiências vitamínicas,,não
+E60,Deficiência de zinco da dieta,IV,não
+E61,Deficiência de outros elementos nutrientes,IV,não
+E63,Outras deficiências nutricionais,IV,não
+E64,Seqüelas de desnutrição e de outras deficiências nutricionais,IV,não
+E65,Adiposidade localizada,IV,não
+E66,Obesidade,IV,não
+E67,Outras formas de hiperalimentação,IV,não
+E68,Seqüelas de hiperalimentação,IV,não
+E70,Distúrbios do metabolismo de aminoácidos aromáticos,IV,não
+E71,Distúrbios do metabolismo de aminoácidos de cadeia ramificada e do metabolismo dos ácidos graxos,IV,não
+E72,Outros distúrbios do metabolismo de aminoácidos,IV,não
+E73,Intolerância à lactose,IV,não
+E74,Outros distúrbios do metabolismo de carboidratos,IV,não
+E75,Distúrbios do metabolismo de esfingolípides e outros distúrbios de depósito de lípides,IV,não
+E76,Distúrbios do metabolismo do glicosaminoglicano,IV,não
+E77,Distúrbios do metabolismo do glicosaminoglicano,,não
+E78,Distúrbios do metabolismo de lipoproteínas e outras lipidemias,IV,não
+E79,Distúrbios do metabolismo de purina e pirimidina,IV,não
+E80,Distúrbios do metabolismo da porfirina e da bilirrubina,IV,não
+E83,Distúrbios do metabolismo de minerais,IV,não
+E84,Fibrose cística,IV,não
+E85,Amiloidose,IV,não
+E86,Depleção de volume,IV,não
+E87,Outros transtornos do equilíbrio hidroeletrolítico e ácido-básico,IV,não
+E88,Outros distúrbios metabólicos,IV,não
+E89,"Transtornos endócrinos e metabólicos pós-procedimentos, não classificados em outra parte",IV,não
+E90,,IV,não
+F00,Demência na doença de Alzheimer (G30.-+),V,não
+F01,Demência vascular,V,não
+F02,Demência em outras doenças classificadas em outra parte,V,não
+F03,Demência não especificada,V,não
+F04,Síndrome amnésica orgânica não induzida pelo álcool ou por outras substâncias psicoativas,V,não
+F05,Delírium não induzido pelo álcool ou por outras substâncias psicoativas,V,não
+F06,Outros transtornos mentais devidos a lesão e disfunção cerebral e a doença física,V,não
+F07,"Transtornos de personalidade e do comportamento devidos a doença, a lesão e a disfunção cerebral",V,não
+F09,Transtorno mental orgânico ou sintomático não especificado,V,não
+F10,Transtornos mentais e comportamentais devidos ao uso de álcool,V,não
+F11,Transtornos mentais e comportamentais devidos ao uso de opiáceos,V,não
+F12,Transtornos mentais e comportamentais devidos ao uso de canabinóides,V,não
+F13,Transtornos mentais e comportamentais devidos ao uso de sedativos e hipnóticos,V,não
+F14,Transtornos mentais e comportamentais devidos ao uso da cocaína,V,não
+F15,"Transtornos mentais e comportamentais devidos ao uso de outros estimulantes, inclusive a cafeína",V,não
+F16,Transtornos mentais e comportamentais devidos ao uso de alucinógenos,V,não
+F17,Transtornos mentais e comportamentais devidos ao uso de fumo,V,não
+F18,Transtornos mentais e comportamentais devidos ao uso de solventes voláteis,V,não
+F19,Transtornos mentais e comportamentais devidos ao uso de múltiplas drogas e ao uso de outras substâncias psicoativas,V,não
+F20,Esquizofrenia,V,não
+F21,Transtorno esquizotípico,V,não
+F22,Transtornos delirantes persistentes,V,não
+F23,Transtornos psicóticos agudos e transitórios,V,não
+F24,Transtorno delirante induzido,V,não
+F25,Transtornos esquizoafetivos,V,não
+F28,Outros transtornos psicóticos não-orgânicos,V,não
+F29,Psicose não-orgânica não especificada,V,não
+F30,Episódio maníaco,V,não
+F31,Transtorno afetivo bipolar,V,não
+F32,Episódios depressivos,V,não
+F33,Transtorno depressivo recorrente,V,não
+F34,Transtornos de humor [afetivos] persistentes,V,não
+F38,Outros transtornos do humor [afetivos],V,não
+F39,Transtorno do humor [afetivo] não especificado,V,não
+F40,Transtornos fóbico-ansiosos,V,não
+F41,Outros transtornos ansiosos,V,não
+F42,Transtorno obsessivo-compulsivo,V,não
+F43,"Reações ao ""stress"" grave e transtornos de adaptação",V,não
+F44,Transtornos dissociativos [de conversão],V,não
+F45,Transtornos somatoformes,V,não
+F48,Outros transtornos neuróticos,V,não
+F50,Transtornos da alimentação,V,não
+F51,Transtornos não-orgânicos do sono devidos a fatores emocionais,V,não
+F52,"Disfunção sexual, não causada por transtorno ou doença orgânica",V,não
+F53,"Transtornos mentais e comportamentais associados ao puerpério, não classificados em outra parte",V,não
+F54,Fatores psicológicos ou comportamentais associados a doença ou a transtornos classificados em outra parte,V,não
+F55,Abuso de substâncias que não produzem dependência,V,não
+F59,"Síndromes comportamentais associados a transtornos das funções fisiológicas e a fatores físicos, não especificadas",V,não
+F60,Transtornos específicos da personalidade,V,não
+F61,Transtornos mistos da personalidade e outros transtornos da personalidade,V,não
+F62,Modificações duradouras da personalidade não atribuíveis a lesão ou doença cerebral,V,não
+F63,Transtornos dos hábitos e dos impulsos,V,não
+F64,Transtornos da identidade sexual,V,não
+F65,Transtornos da preferência sexual,V,não
+F66,Transtornos psicológicos e comportamentais associados ao desenvolvimento sexual e à sua orientação,V,não
+F68,Outros transtornos da personalidade e do comportamento do adulto,V,não
+F69,"Transtorno da personalidade e do comportamento do adulto, não especificado",V,não
+F70,Retardo mental leve,V,não
+F71,Retardo mental moderado,V,não
+F72,Retardo mental grave,V,não
+F73,Retardo mental profundo,V,não
+F78,Outro retardo mental,V,não
+F79,Retardo mental não especificado,V,não
+F80,Transtornos específicos do desenvolvimento da fala e da linguagem,V,não
+F81,Transtornos específicos do desenvolvimento das habilidades escolares,V,não
+F82,Transtorno específico do desenvolvimento motor,V,não
+F83,Transtornos específicos misto do desenvolvimento,V,não
+F84,Transtornos globais do desenvolvimento,V,não
+F88,Outros transtornos do desenvolvimento psicológico,V,não
+F89,Transtorno do desenvolvimento psicológico não especificado,V,não
+F90,Transtornos hipercinéticos,V,não
+F91,Distúrbios de conduta,V,não
+F92,Transtornos mistos de conduta e das emoções,V,não
+F93,Transtornos emocionais com início especificamente na infância,V,não
+F94,Transtornos do funcionamento social com início especificamente durante a infância ou a adolescência,V,não
+F95,,V,não
+F98,,V,não
+F99,,V,não
+G00,Meningite bacteriana não classificada em outra parte,VI,não
+G01,Meningite em doenças bacterianas classificadas em outra parte,VI,não
+G02,Meningite em outras doenças infecciosas e parasitárias classificadas em outra parte,VI,não
+G03,Meningite devida a outras causas e a causas não especificadas,VI,não
+G04,"Encefalite, mielite e encefalomielite",VI,não
+G05,"Encefalite, mielite e encefalomielite em doenças classificadas em outra parte",VI,não
+G06,Abscesso e granuloma intracranianos e intra-raquidianos,VI,não
+G07,Abscesso e granuloma intracranianos e intraspinais em doenças classificadas em outra parte,VI,não
+G08,Flebite e tromboflebite intracranianas e intra-raquidianas,VI,não
+G09,Seqüelas de doenças inflamatórias do sistema nervoso central,VI,não
+G10,Doença de Huntington,VI,não
+G11,Ataxia hereditária,VI,não
+G12,Atrofia muscular espinal e síndromes correlatas,VI,não
+G13,Atrofias sistêmicas que afetam principalmente o sistema nervoso central em doenças classificadas em outra parte,VI,não
+G20,Doença de Parkinson,VI,não
+G21,Parkinsonismo secundário,VI,não
+G22,Parkinsonismo em doenças classificadas em outra parte,VI,não
+G23,Outras doenças degenerativas dos gânglios da base,VI,não
+G24,Distonia,VI,não
+G25,Outras doenças extrapiramidais e transtornos dos movimentos,VI,não
+G26,Doenças extrapiramidais e transtornos dos movimentos em doenças classificadas em outra parte,VI,não
+G30,Doença de Alzheimer,VI,não
+G31,Outras doenças degenerativas do sistema nervoso não classificadas em outra parte,VI,não
+G32,Outros transtornos degenerativos do sistema nervoso em doenças classificadas em outra parte,VI,não
+G35,Esclerose múltipla,VI,não
+G36,Outras desmielinizações disseminadas agudas,VI,não
+G37,Outras doenças desmielinizantes do sistema nervoso central,VI,não
+G40,Epilepsia,VI,não
+G41,Estado de mal epiléptico,VI,não
+G43,Enxaqueca,VI,não
+G44,Outras síndromes de algias cefálicas,VI,não
+G45,Acidentes vasculares cerebrais isquêmicos transitórios e síndromes correlatas,VI,não
+G46,Síndromes vasculares cerebrais que ocorrem em doenças cerebrovasculares (I60-I67+),VI,não
+G47,Distúrbios do sono,VI,não
+G50,Transtornos do nervo trigêmeo,VI,não
+G51,Transtornos do nervo facial,VI,não
+G52,Transtornos de outros nervos cranianos,VI,não
+G53,Transtornos dos nervos cranianos em doenças classificadas em outra parte,VI,não
+G54,Transtornos das raízes e dos plexos nervosos,VI,não
+G55,Compressões das raízes e dos plexos nervosos em doenças classificadas em outra parte,VI,não
+G56,Mononeuropatias dos membros superiores,VI,não
+G57,Mononeuropatias dos membros inferiores,VI,não
+G58,Outras mononeuropatias,VI,não
+G59,Mononeuropatias em doenças classificadas em outra parte,VI,não
+G60,Neuropatia hereditária e idiopática,VI,não
+G61,Polineuropatia inflamatória,VI,não
+G62,Outras polineuropatias,VI,não
+G63,Polineuropatia em doenças classificadas em outra parte,VI,não
+G64,Outros transtornos do sistema nervoso periférico,VI,não
+G70,Miastenia gravis e outros transtornos neuromusculares,VI,não
+G71,Transtornos primários dos músculos,VI,não
+G72,Outras miopatias,VI,não
+G73,Transtornos da junção mioneural e dos músculos em doenças classificadas em outra parte,VI,não
+G80,Paralisia cerebral infantil,VI,não
+G81,Hemiplegia,VI,não
+G82,Paraplegia e tetraplegia,VI,não
+G83,Outras síndromes paralíticas,VI,não
+G90,Transtornos do sistema nervoso autônomo,VI,não
+G91,Hidrocefalia,VI,não
+G92,Encefalopatia tóxica,VI,não
+G93,Outros transtornos do encéfalo,VI,não
+G94,Outros transtornos do encéfalo em doenças classificadas em outra parte,VI,não
+G95,Outras doenças da medula espinal,VI,não
+G96,Outros transtornos do sistema nervoso central,VI,não
+G97,Transtornos pós-procedimento do sistema nervoso não classificados em outra parte,VI,não
+G98,Outras transtornos do sistema nervoso não classificados em outra parte,VI,não
+G99,,VI,não
+H00,Hordéolo e calázio,VII,não
+H01,Outras inflamações da pálpebra,VII,não
+H02,Outros transtornos da pálpebra,VII,não
+H03,Transtornos da pálpebra em doenças classificadas em outras partes,VII,não
+H04,Transtornos do aparelho lacrimal,VII,não
+H05,Transtornos da órbita,VII,não
+H06,Transtornos do aparelho lacrimal e da órbita em doenças classificadas em outra parte,VII,não
+H10,Conjuntivite,VII,não
+H11,Outros transtornos da conjuntiva,VII,não
+H13,Transtornos da conjuntiva em doenças classificadas em outra parte,VII,não
+H15,Transtornos da esclerótica,VII,não
+H16,Ceratite,VII,não
+H17,Cicatrizes e opacidades da córnea,VII,não
+H18,Outros transtornos da córnea,VII,não
+H19,Transtorno da esclerótica e da córnea em doenças classificadas em outra parte,VII,não
+H20,Iridociclite,VII,não
+H21,Outros transtornos da íris e do corpo ciliar,VII,não
+H22,Transtornos da íris e do corpo ciliar em doenças classificadas em outra parte,VII,não
+H25,Catarata senil,VII,não
+H26,Outras cataratas,VII,não
+H27,Outros transtornos do cristalino,VII,não
+H28,Catarata e outros transtornos do cristalino em doenças classificadas em outra parte,VII,não
+H30,Inflamação coriorretiniana,VII,não
+H31,Outros transtornos da coróide,VII,não
+H32,Transtornos coriorretinianos em doenças classificadas em outra parte,VII,não
+H33,Descolamentos e defeitos da retina,VII,não
+H34,Oclusões vasculares da retina,VII,não
+H35,Outros transtornos da retina,VII,não
+H36,Transtornos da retina em doenças classificadas em outra parte,VII,não
+H40,Glaucoma,VII,não
+H42,Glaucoma em doenças classificadas em outra parte,VII,não
+H43,Transtornos do humor vítreo,VII,não
+H44,Transtornos do globo ocular,VII,não
+H45,Transtornos do humor vítreo e do globo ocular em doenças classificadas em outra parte,VII,não
+H46,Neurite óptica,VII,não
+H47,Outros transtornos do nervo óptico e das vias ópticas,VII,não
+H48,Transtornos do nervo óptico [segundo par] e das vias ópticas em doenças classificadas em outra parte,VII,não
+H49,Estrabismo paralítico,VII,não
+H50,Outros estrabismos,VII,não
+H51,Outros transtornos do movimento binocular,VII,não
+H52,,VII,não
+H53,,VII,não
+H54,,VII,não
+H55,,VII,não
+H57,,VII,não
+H58,,VII,não
+H59,,VII,não
+H60,Otite externa,VIII,não
+H61,Outros transtornos do ouvido externo,VIII,não
+H62,Transtornos do ouvido externo em doenças classificadas em outra parte,VIII,não
+H65,Otite média não-supurativa,VIII,não
+H66,Otite média supurativa e as não especificadas,VIII,não
+H67,Otite média em doenças classificadas em outra parte,VIII,não
+H68,Salpingite e obstrução da trompa de Eustáquio,VIII,não
+H69,Outros transtornos da trompa de Eustáquio,VIII,não
+H70,Mastoidite e afecções correlatas,VIII,não
+H71,Colesteatoma do ouvido médio,VIII,não
+H72,Perfuração da membrana do tímpano,VIII,não
+H73,Outros transtornos da membrana do tímpano,VIII,não
+H74,Outros transtornos do ouvido médio e da mastóide,VIII,não
+H75,Outros transtornos do ouvido médio e da mastóide em doenças classificadas em outra parte,VIII,não
+H80,Otosclerose,VIII,não
+H81,Transtornos da função vestibular,VIII,não
+H82,Síndromes vertiginosas em doenças classificadas em outra parte,VIII,não
+H83,Outros transtornos do ouvido interno,VIII,não
+H90,Perda de audição por transtorno de condução e/ou neuro-sensorial,VIII,não
+H91,Outras perdas de audição,VIII,não
+H92,Otalgia e secreção auditiva,VIII,não
+H93,Outros transtornos do ouvido não classificados em outra parte,VIII,não
+H94,Outros transtornos do ouvido em doenças classificadas em outra parte,VIII,não
+H95,,VIII,não
+I00,Febre reumática sem menção de comprometimento do coração,IX,não
+I01,Febre reumática com comprometimento do coração,IX,não
+I02,Coréia reumática,IX,não
+I05,Doenças reumáticas da valva mitral,IX,não
+I06,Doenças reumáticas da valva aórtica,IX,não
+I07,Doenças reumáticas da valva tricúspide,IX,não
+I08,Doenças de múltiplas valvas,IX,não
+I09,Outras doenças reumáticas do coração,IX,não
+I10,Hipertensão essencial (primária),IX,não
+I11,Doença cardíaca hipertensiva,IX,não
+I12,Doença renal hipertensiva,IX,não
+I13,Doença cardíaca e renal hipertensiva,IX,não
+I15,Hipertensão secundária,IX,não
+I20,Angina pectoris,IX,não
+I21,Infarto agudo do miocárdio,IX,não
+I22,Infarto do miocárdio recorrente,IX,não
+I23,Algumas complicações atuais subseqüentes ao infarto agudo do miocárdio,IX,não
+I24,Outras doenças isquêmicas agudas do coração,IX,não
+I25,Doença isquêmica crônica do coração,IX,não
+I26,Embolia pulmonar,IX,não
+I27,Outras formas de doença cardíaca pulmonar,IX,não
+I28,Outras doenças dos vasos pulmonares,IX,não
+I30,Pericardite aguda,IX,não
+I31,Outras doenças do pericárdio,IX,não
+I32,Pericardite em doenças classificadas em outra parte,IX,não
+I33,Endocardite aguda e subaguda,IX,não
+I34,Transtornos não-reumáticos da valva mitral,IX,não
+I35,Transtornos não-reumáticos da valva aórtica,IX,não
+I36,Transtornos não-reumáticos da valva tricúspide,IX,não
+I37,Transtornos da valva pulmonar,IX,não
+I38,Endocardite de valva não especificada,IX,não
+I39,Endocardite e transtornos valvulares cardíacos em doenças classificadas em outra parte,IX,não
+I40,Miocardite aguda,IX,não
+I41,Miocardite em doenças classificadas em outra parte,IX,não
+I42,Cardiomiopatias,IX,não
+I43,Cardiomiopatia em doenças classificadas em outra parte,IX,não
+I44,Bloqueio atrioventricular e do ramo esquerdo,IX,não
+I45,Outros transtornos de condução,IX,não
+I46,Parada cardíaca,IX,não
+I47,Taquicardia paroxística,IX,não
+I48,"""Flutter"" e fibrilação atrial",IX,não
+I49,Outras arritmias cardíacas,IX,não
+I50,Insuficiência cardíaca,IX,não
+I51,Complicações de cardiopatias e doenças cardíacas mal definidas,IX,não
+I52,Outras afecções cardíacas em doenças classificadas em outra parte,IX,não
+I60,Hemorragia subaracnóide,IX,não
+I61,Hemorragia intracerebral,IX,não
+I62,Outras hemorragias intracranianas não-traumáticas,IX,não
+I63,Infarto cerebral,IX,não
+I64,"Acidente vascular cerebral, não especificado como hemorrágico ou isquêmico",IX,não
+I65,Oclusão e estenose de artérias pré-cerebrais que não resultam em infarto cerebral,IX,não
+I66,Oclusão e estenose de artérias cerebrais que não resultam em infarto cerebral,IX,não
+I67,Outras doenças cerebrovasculares,IX,não
+I68,Transtornos cerebrovasculares em doenças classificadas em outra parte,IX,não
+I69,Seqüelas de doenças cerebrovasculares,IX,não
+I70,Aterosclerose,IX,não
+I71,Aneurisma e dissecção da aorta,IX,não
+I72,Outros aneurismas,IX,não
+I73,Outras doenças vasculares periféricas,IX,não
+I74,Embolia e trombose arteriais,IX,não
+I77,Outras afecções das artérias e arteríolas,IX,não
+I78,Doenças dos capilares,IX,não
+I79,"Transtornos das artérias, das arteríolas e dos capilares em doenças classificadas em outra parte",IX,não
+I80,Flebite e tromboflebite,IX,não
+I81,Trombose da veia porta,IX,não
+I82,Outra embolia e trombose venosas,IX,não
+I83,Varizes dos membros inferiores,IX,não
+I84,Hemorróidas,IX,não
+I85,Varizes esofagianas,IX,não
+I86,Varizes de outras localizações,IX,não
+I87,Outras transtornos das veias,IX,não
+I88,Linfadenite inespecífica,IX,não
+I89,Outros transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos,IX,não
+I95,Hipotensão,IX,não
+I97,"Transtornos do aparelho circulatório, subseqüentes a procedimentos não classificados em outra parte",IX,não
+I98,Outros transtornos do aparelho circulatório em doenças classificadas em outra parte,IX,não
+I99,,IX,não
+J00,Nasofaringite aguda [resfriado comum],X,não
+J01,Sinusite aguda,X,não
+J02,Faringite aguda,X,não
+J03,Amigdalite aguda,X,não
+J04,Laringite e traqueíte agudas,X,não
+J05,Laringite obstrutiva aguda [crupe] e epiglotite,X,não
+J06,Infecções agudas das vias aéreas superiores de localizações múltiplas e não especificadas,X,não
+J09,Influenza [gripe] devida a vírus identificado da gripe aviária,X,não
+J10,Influenza devida a vírus da influenza [gripe] identificado,X,não
+J11,Influenza [gripe] devida a vírus não identificado,X,não
+J12,Pneumonia viral não classificada em outra parte,X,não
+J13,Pneumonia devida a Streptococcus pneumoniae,X,não
+J14,Pneumonia devida a Haemophilus infuenzae,X,não
+J15,Pneumonia bacteriana não classificada em outra parte,X,não
+J16,Pneumonia devida a outros microorganismos infecciosos especificados não classificados em outra parte,X,não
+J17,Pneumonia em doenças classificadas em outra parte,X,não
+J18,Pneumonia por microorganismo não especificada,X,não
+J20,Bronquite aguda,X,não
+J21,Bronquiolite aguda,X,não
+J22,Infecções agudas não especificada das vias aéreas inferiores,X,não
+J30,Rinite alérgica e vasomotora,X,não
+J31,"Rinite, nasofaringite e faringite crônicas",X,não
+J32,Sinusite crônica,X,não
+J33,Pólipo nasal,X,não
+J34,Outros transtornos do nariz e dos seios paranasais,X,não
+J35,Doenças crônicas das amígdalas e das adenóides,X,não
+J36,Abscesso periamigdaliano,X,não
+J37,Laringite e laringotraqueíte crônicas,X,não
+J38,Doenças das cordas vocais e da laringe não classificadas em outra parte,X,não
+J39,Outras doenças das vias aéreas superiores,X,não
+J40,Bronquite não especificada como aguda ou crônica,X,não
+J41,Bronquite crônica simples e a mucopurulenta,X,não
+J42,Bronquite crônica não especificada,X,não
+J43,Enfisema,X,não
+J44,Outras doenças pulmonares obstrutivas crônicas,X,não
+J45,Asma,X,não
+J46,Estado de mal asmático,X,não
+J47,Bronquectasia,X,não
+J60,Pneumoconiose dos mineiros de carvão,X,não
+J61,Pneumoconiose devida a amianto [asbesto] e outras fibras minerais,X,não
+J62,Pneumoconiose devida a poeira que contenham sílica,X,não
+J63,Pneumoconiose devida a outras poeiras inorgânicas,X,não
+J64,Pneumoconiose não especificada,X,não
+J65,Pneumoconiose associada com tuberculose,X,não
+J66,Doenças das vias aéreas devida a poeiras orgânicas específicas,X,não
+J67,Pneumonite de hipersensibilidade devida a poeiras orgânicas,X,não
+J68,"Afecções respiratórias devidas a inalação de produtos químicos, gases, fumaças e vapores",X,não
+J69,Pneumonite devida a sólidos e líquidos,X,não
+J70,Afecções respiratórias devida a outros agentes externos,X,não
+J80,Síndrome do desconforto respiratório do adulto,X,não
+J81,"Edema pulmonar, não especificado de outra forma",X,não
+J82,"Eosinofilia pulmonar, não classificada em outra parte",X,não
+J84,Outras doenças pulmonares intersticiais,X,não
+J85,Abscesso do pulmão e do mediastino,X,não
+J86,Piotórax,X,não
+J90,Derrame pleural não classificado em outra parte,X,não
+J91,Derrame pleural em afecções classificadas em outra parte,X,não
+J92,Placas pleurais,X,não
+J93,Pneumotórax,X,não
+J94,Outras afecções pleurais,X,não
+J95,Afecções respiratórias pós-procedimentos não classificadas em outra parte,X,não
+J96,Insuficiência respiratória não classificada de outra parte,X,não
+J98,Outros transtornos respiratórios,X,não
+J99,,X,não
+K00,Distúrbios do desenvolvimento e da erupção dos dentes,XI,não
+K01,Dentes inclusos e impactados,XI,não
+K02,Cárie dentária,XI,não
+K03,Outras doenças dos tecidos dentários duros,XI,não
+K04,Doenças da polpa e dos tecidos periapicais,XI,não
+K05,Gengivite e doenças periodontais,XI,não
+K06,Outros transtornos da gengiva e do rebordo alveolar sem dentes,XI,não
+K07,Anomalias dentofaciais (inclusive a maloclusão),XI,não
+K08,Outros transtornos dos dentes e de suas estruturas de sustentação,XI,não
+K09,Cistos da região bucal não classificados em outra parte,XI,não
+K10,Outras doenças dos maxilares,XI,não
+K11,Doenças das glândulas salivares,XI,não
+K12,Estomatite e lesões correlatas,XI,não
+K13,Outras doenças do lábio e da mucosa oral,XI,não
+K14,Doenças da língua,XI,não
+K20,Esofagite,XI,não
+K21,Doença de refluxo gastroesofágico,XI,não
+K22,Outras doenças do esôfago,XI,não
+K23,Transtornos do esôfago em doenças classificadas em outra parte,XI,não
+K25,Úlcera gástrica,XI,não
+K26,Úlcera duodenal,XI,não
+K27,Úlcera péptica de localização não especificada,XI,não
+K28,Úlcera gastrojejunal,XI,não
+K29,Gastrite e duodenite,XI,não
+K30,Dispepsia,XI,não
+K31,Outras doenças do estômago e do duodeno,XI,não
+K35,Apendicite aguda,XI,não
+K36,Outras formas de apendicite,XI,não
+K37,"Apendicite, sem outras especificações",XI,não
+K38,Outras doenças do apêndice,XI,não
+K40,Hérnia inguinal,XI,não
+K41,Hérnia femoral,XI,não
+K42,Hérnia umbilical,XI,não
+K43,Hérnia ventral,XI,não
+K44,Hérnia diafragmática,XI,não
+K45,Outras hérnias abdominais,XI,não
+K46,Hérnia abdominal não especificada,XI,não
+K50,Doença de Crohn [enterite regional],XI,não
+K51,Colite ulcerativa,XI,não
+K52,Outras gastroenterites e colites não-infecciosas,XI,não
+K55,Transtornos vasculares do intestino,XI,não
+K56,Íleo paralítico e obstrução intestinal sem hérnia,XI,não
+K57,Doença diverticular do intestino,XI,não
+K58,Síndrome do cólon irritável,XI,não
+K59,Outros transtornos funcionais do intestino,XI,não
+K60,Fissura e fístula das regiões anal e retal,XI,não
+K61,Abscesso das regiões anal e retal,XI,não
+K62,Outras doenças do reto e do ânus,XI,não
+K63,Outras doenças do intestino,XI,não
+K65,Peritonite,XI,não
+K66,Outros transtornos do peritônio,XI,não
+K67,"Comprometimento do peritônio, em doenças infecciosas classificadas em outra parte",XI,não
+K70,Doença alcoólica do fígado,XI,não
+K71,Doença hepática tóxica,XI,não
+K72,Insuficiência hepática não classificada em outra parte,XI,não
+K73,Hepatite crônica não classificada em outra parte,XI,não
+K74,Fibrose e cirrose hepáticas,XI,não
+K75,Outras doenças inflamatórias do fígado,XI,não
+K76,Outras doenças do fígado,XI,não
+K77,Transtornos do fígado em doenças classificadas em outra parte,XI,não
+K80,Colelitíase,XI,não
+K81,Colecistite,XI,não
+K82,Outras doenças da vesícula biliar,XI,não
+K83,Outras doenças das vias biliares,XI,não
+K85,,XI,não
+K86,,XI,não
+K87,,XI,não
+K90,,XI,não
+K91,,XI,não
+K92,,XI,não
+K93,,XI,não
+L00,Síndrome da pele escaldada estafilocócica do recém-nascido,XII,não
+L01,Impetigo,XII,não
+L02,"Abscesso cutâneo, furúnculo e antraz",XII,não
+L03,Celulite (Flegmão),XII,não
+L04,Linfadenite aguda,XII,não
+L05,Cisto pilonidal,XII,não
+L08,Outras infecções localizadas da pele e do tecido subcutâneo,XII,não
+L10,Pênfigo,XII,não
+L11,Outras afecções acantolíticas,XII,não
+L12,Penfigóide,XII,não
+L13,Outras afecções bolhosas,XII,não
+L14,Afecções bolhosas em doenças classificadas em outra parte,XII,não
+L20,Dermatite atópica,XII,não
+L21,Dermatite seborréica,XII,não
+L22,Dermatite das fraldas,XII,não
+L23,Dermatites alérgicas de contato,XII,não
+L24,Dermatites de contato por irritantes,XII,não
+L25,Dermatite de contato não especificada,XII,não
+L26,Dermatite esfoliativa,XII,não
+L27,Dermatite devida a substâncias de uso interno,XII,não
+L28,Líquen simples crônico e prurigo,XII,não
+L29,Prurido,XII,não
+L30,Outras dermatites,XII,não
+L40,Psoríase,XII,não
+L41,Parapsoríase,XII,não
+L42,Pitiríase rósea,XII,não
+L43,Líquen plano,XII,não
+L44,Outras afecções pápulo-descamativas,XII,não
+L45,Afecções pápulo-descamativas em doenças classificadas em outra parte,XII,não
+L50,Urticária,XII,não
+L51,Eritema polimorfo (eritema multiforme),XII,não
+L52,Eritema nodoso,XII,não
+L53,Outras afecções eritematosas,XII,não
+L54,Eritema em doenças classificadas em outra parte,XII,não
+L55,Queimadura solar,XII,não
+L56,Outras alterações agudas da pele devidas a radiação ultravioleta,XII,não
+L57,Alterações da pele devidas à exposição crônica à radiação não ionizante,XII,não
+L58,Radiodermatite,XII,não
+L59,Outras afecções da pele e do tecido subcutâneo relacionadas com a radiação,XII,não
+L60,Afecções das unhas,XII,não
+L62,Afecções das unhas em doenças classificadas em outra parte,XII,não
+L63,Alopécia areata,XII,não
+L64,Alopécia androgênica,XII,não
+L65,Outras formas não cicatriciais da perda de cabelos ou pêlos,XII,não
+L66,"Alopécia cicatricial [perda de cabelos ou pêlos, cicatricial]",XII,não
+L67,Anormalidades da cor e do pedículo dos cabelos e dos pêlos,XII,não
+L68,Hipertricose,XII,não
+L70,Acne,XII,não
+L71,Rosácea,XII,não
+L72,Cistos foliculares da pele e do tecido subcutâneo,XII,não
+L73,Outras afecções foliculares,XII,não
+L74,Afecções das glândulas sudoríparas écrinas,XII,não
+L75,Afecções das glândulas sudoríparas apócrinas,XII,não
+L80,Vitiligo,XII,não
+L81,Outros transtornos da pigmentação,XII,não
+L82,Ceratose seborréica,XII,não
+L83,Acantose nigricans,XII,não
+L84,Calos e calosidades,XII,não
+L85,Outras formas de espessamento epidérmico,XII,não
+L86,Ceratodermia em doenças classificadas em outra parte,XII,não
+L87,Transtornos da eliminação transepidérmica,XII,não
+L88,Piodermite gangrenosa,XII,não
+L89,Úlcera de decúbito,XII,não
+L90,Afecções atróficas da pele,XII,não
+L91,Afecções hipertróficas da pele,XII,não
+L92,Afecções granulomatosas da pele e do tecido subcutâneo,XII,não
+L93,Lúpus eritematoso,XII,não
+L94,Outras afecções localizadas do tecido conjuntivo,XII,não
+L95,Vasculite limitada a pele não classificadas em outra parte,XII,não
+L97,Úlcera dos membros inferiores não classificada em outra parte,XII,não
+L98,Outras afecções da pele e do tecido subcutâneo não classificadas em outra parte,XII,não
+L99,,XII,não
+M00,Artrite piogênica,XIII,sim
+M01,Infecções diretas da articulação em doenças infecciosas e parasitárias classificadas em outra parte,XIII,sim
+M02,Artropatias reacionais,XIII,sim
+M03,Artropatias pós-infecciosas e reacionais em doenças infecciosas classificadas em outra parte,XIII,sim
+M05,Artrite reumatóide soro-positiva,XIII,sim
+M06,Outras artrites reumatóides,XIII,sim
+M07,Artropatias psoriásicas e enteropáticas,XIII,sim
+M08,Artrite juvenil,XIII,sim
+M09,Artrite juvenil em doenças classificadas em outra parte,XIII,sim
+M10,Gota,XIII,sim
+M11,Outras artropatias por deposição de cristais,XIII,sim
+M12,Outras artropatias especificadas,XIII,sim
+M13,Outras artrites,XIII,sim
+M14,Artropatias em outras doenças classificadas em outra parte,XIII,sim
+M15,Poliartrose,XIII,sim
+M16,Coxartrose [artrose do quadril],XIII,sim
+M17,Gonartrose [artrose do joelho],XIII,sim
+M18,Artrose da primeira articulação carpometacarpiana,XIII,sim
+M19,Outras artroses,XIII,sim
+M20,Deformidades adquiridas dos dedos das mãos e dos pés,XIII,sim
+M21,Outras deformidades adquiridas dos membros,XIII,sim
+M22,Transtornos da rótula [patela],XIII,sim
+M23,Transtornos internos dos joelhos,XIII,sim
+M24,Outras transtornos articulares específicos,XIII,sim
+M25,Outros transtornos articulares não classificados em outra parte,XIII,sim
+M30,Poliarterite nodosa e afecções correlatas,XIII,sim
+M31,Outras vasculopatias necrotizantes,XIII,sim
+M32,Lúpus eritematoso disseminado [sistêmico],XIII,sim
+M33,Dermatopoliomiosite,XIII,não
+M34,Esclerose sistêmica,XIII,sim
+M35,Outras afecções sistêmicas do tecido conjuntivo,XIII,sim
+M36,Doenças sistêmicas do tecido conjuntivo em doenças classificadas em outra parte,XIII,sim
+M40,Cifose e lordose,XIII,sim
+M41,Escoliose,XIII,sim
+M42,Osteocondrose da coluna vertebral,XIII,sim
+M43,Outras dorsopatias deformantes,XIII,sim
+M45,Espondilite ancilosante,XIII,sim
+M46,Outras espondilopatias inflamatórias,XIII,sim
+M47,Espondilose,XIII,sim
+M48,Outras espondilopatias,XIII,sim
+M49,Espondilopatias em doenças classificadas em outra parte,XIII,sim
+M50,Transtornos dos discos cervicais,XIII,sim
+M51,Outros transtornos de discos intervertebrais,XIII,sim
+M53,Outras dorsopatias não classificadas em outra parte,XIII,sim
+M54,Dorsalgia,XIII,sim
+M60,Miosite,XIII,sim
+M61,Calcificação e ossificação do músculo,XIII,sim
+M62,Outros transtornos musculares,XIII,sim
+M63,Transtornos de músculo em doenças classificadas em outra parte,XIII,sim
+M65,Sinovite e tenossinovite,XIII,sim
+M66,Ruptura espontânea de sinóvia e de tendão,XIII,sim
+M67,Outros transtornos das sinóvias e dos tendões,XIII,sim
+M68,Transtorno de sinóvias e de tendões em doenças classificadas em outra parte,XIII,sim
+M70,"Transtornos dos tecidos moles relacionados com o uso, uso excessivo e pressão",XIII,sim
+M71,Outras bursopatias,XIII,sim
+M72,Transtornos fibroblásticos,XIII,sim
+M73,Transtornos dos tecidos moles em doenças classificadas em outra parte,XIII,não
+M75,Lesões do ombro,XIII,sim
+M76,"Entesopatias dos membros inferiores, excluindo pé",XIII,sim
+M77,Outras entesopatias,XIII,sim
+M79,"Outros transtornos dos tecidos moles, não classificados em outra parte",XIII,não
+M80,Osteoporose com fratura patológica,XIII,sim
+M81,Osteoporose sem fratura patológica,XIII,sim
+M82,Osteoporose em doenças classificadas em outra parte,XIII,sim
+M83,Osteomalácia do adulto,XIII,sim
+M84,Transtornos da continuidade do osso,XIII,sim
+M85,Outros transtornos da densidade e da estrutura ósseas,XIII,sim
+M86,Osteomielite,XIII,sim
+M87,Osteonecrose,XIII,sim
+M88,Doença de Paget do osso (osteíte deformante),XIII,sim
+M89,Outros transtornos ósseos,XIII,sim
+M90,Osteopatias em doenças classificadas em outra parte,XIII,sim
+M91,Osteocondrose juvenil do quadril e da pelve,XIII,sim
+M92,Outras osteocondroses juvenis,XIII,sim
+M93,Outras osteocondropatias,XIII,sim
+M94,Outros transtornos das cartilagens,XIII,sim
+M95,Outras deformidades adquiridas do sistema osteomuscular e do tecido conjuntivo,XIII,sim
+M96,,XIII,sim
+M99,,XIII,sim
+N00,Síndrome nefrítica aguda,XIV,não
+N01,Síndrome nefrítica rapidamente progressiva,XIV,não
+N02,Hematúria recidivante e persistente,XIV,não
+N03,Síndrome nefrítica crônica,XIV,não
+N04,Síndrome nefrótica,XIV,não
+N05,Síndrome nefrítica não especificada,XIV,não
+N06,Proteinúria isolada com lesão morfológica especificada,XIV,não
+N07,Nefropatia hereditária não classificada em outra parte,XIV,não
+N08,Transtornos glomerulares em doenças classificadas em outra parte,XIV,não
+N10,Nefrite túbulo-intersticial aguda,XIV,não
+N11,Nefrite túbulo-intersticial crônica,XIV,não
+N12,Nefrite túbulo-intersticial não especificada se aguda ou crônica,XIV,não
+N13,Uropatia obstrutiva e por refluxo,XIV,não
+N14,Afecções tubulares e túbulo-intersticiais induzidas por drogas ou metais pesados,XIV,não
+N15,Outras doenças renais túbulo-intersticiais,XIV,não
+N16,Transtornos renais túbulo-intersticiais em doenças classificadas em outra parte,XIV,não
+N17,Insuficiência renal aguda,XIV,não
+N18,Insuficiência renal crônica,XIV,não
+N19,Insuficiência renal não especificada,XIV,não
+N20,Calculose do rim e do ureter,XIV,não
+N21,Calculose do trato urinário inferior,XIV,não
+N22,Calculose do trato urinário inferior em doenças classificadas em outra parte,XIV,não
+N23,Cólica nefrética não especificada,XIV,não
+N25,Transtornos resultantes de função renal tubular alterada,XIV,não
+N26,"Rim contraído, não especificado",XIV,não
+N27,Hipoplasia renal de causa desconhecida,XIV,não
+N28,Outros transtornos do rim e do ureter não classificado em outra parte,XIV,não
+N29,Outros transtornos do rim e do ureter em doenças classificadas em outra parte,XIV,não
+N30,Cistite,XIV,não
+N31,Disfunções neuromusculares da bexiga não classificados em outra parte,XIV,não
+N32,Outros transtornos da bexiga,XIV,não
+N33,Transtornos da bexiga em doenças classificadas em outra parte,XIV,não
+N34,Uretrite e síndrome uretral,XIV,não
+N35,Estenose da uretra,XIV,não
+N36,Outros transtornos da uretra,XIV,não
+N37,Transtornos da uretra em doenças classificadas em outra parte,XIV,não
+N39,Outros transtornos do trato urinário,XIV,não
+N40,Hiperplasia da próstata,XIV,não
+N41,Doenças inflamatórias da próstata,XIV,não
+N42,Outras afecções da próstata,XIV,não
+N43,Hidrocele e espermatocele,XIV,não
+N44,Torção do testículo,XIV,não
+N45,Orquite e epididimite,XIV,não
+N46,Infertilidade masculina,XIV,não
+N47,"Hipertrofia do prepúcio, fimose e parafimose",XIV,não
+N48,Outros transtornos do pênis,XIV,não
+N49,"Transtornos inflamatórios de órgãos genitais masculinos, não classificados em outra parte",XIV,não
+N50,Outros transtornos dos órgãos genitais masculinos,XIV,não
+N51,Transtornos dos órgãos genitais masculinos em doenças classificadas em outra parte,XIV,não
+N60,Displasias mamárias benignas,XIV,não
+N61,Transtornos inflamatórios da mama,XIV,não
+N62,Hipertrofia da mama,XIV,não
+N63,Nódulo mamário não especificado,XIV,não
+N64,Outras doenças da mama,XIV,não
+N70,Salpingite e ooforite,XIV,não
+N71,"Doença inflamatória do útero, exceto o colo",XIV,não
+N72,Doença inflamatória do colo do útero,XIV,não
+N73,Outras doenças inflamatórias pélvicas femininas,XIV,não
+N74,Transtornos inflamatórios da pelve feminina em doenças classificadas em outra parte,XIV,não
+N75,Doenças da glândula de Bartholin,XIV,não
+N76,Outras afecções inflamatórias da vagina e da vulva,XIV,não
+N77,Ulceração e inflamação vulvovaginais em doenças classificadas em outra parte,XIV,não
+N80,Endometriose,XIV,não
+N81,Prolapso genital feminino,XIV,não
+N82,Fístulas do trato genital feminino,XIV,não
+N83,"Transtornos não-inflamatórios do ovário, da trompa de Falópio e do ligamento largo",XIV,não
+N84,Pólipo do trato genital feminino,XIV,não
+N85,"Outros transtornos não-inflamatórios do útero, exceto do colo do útero",XIV,não
+N86,Erosão e ectrópio do colo do útero,XIV,não
+N87,Displasia do colo do útero,XIV,não
+N88,Outros transtornos não-inflamatórios do colo do útero,XIV,não
+N89,Outros transtornos não-inflamatórios da vagina,XIV,não
+N90,Outros transtornos não-inflamatórios da vulva e do períneo,XIV,não
+N91,"Menstruação ausente, escassa e pouco freqüente",XIV,não
+N92,"Menstruação excessiva, freqüente e irregular",XIV,não
+N93,Outros sangramentos anormais do útero e da vagina,XIV,não
+N94,Dor e outras afecções associadas com os órgãos genitais femininos e com o ciclo menstrual,XIV,não
+N95,Transtornos da menopausa e da perimenopausa,XIV,não
+N96,Abortamento habitual,XIV,não
+N97,Infertilidade feminina,XIV,não
+N98,Complicações associadas à fecundação artificial,XIV,não
+N99,,XIV,não
+O00,Gravidez ectópica,XV,não
+O01,Mola hidatiforme,XV,não
+O02,Outros produtos anormais da concepção,XV,não
+O03,Aborto espontâneo,XV,não
+O04,Aborto por razões médicas e legais,XV,não
+O05,Outros tipos de aborto,XV,não
+O06,Aborto não especificado,XV,não
+O07,Falha de tentativa de aborto,XV,não
+O08,Complicações conseqüentes a aborto e gravidez ectópica ou molar,XV,não
+O10,"Hipertensão pré-existente complicando a gravidez, o parto e o puerpério",XV,não
+O11,Distúrbio hipertensivo pré-existente com proteinúria superposta,XV,não
+O12,"Edema e proteinúria gestacionais [induzidos pela gravidez], sem hipertensão",XV,não
+O13,Hipertensão gestacional [induzida pela gravidez] sem proteinúria significativa,XV,não
+O14,Hipertensão gestacional [induzida pela gravidez] com proteinúria significativa,XV,não
+O15,Eclâmpsia,XV,não
+O16,Hipertensão materna não especificada,XV,não
+O20,Hemorragia do início da gravidez,XV,não
+O21,Vômitos excessivos na gravidez,XV,não
+O22,Complicações venosas na gravidez,XV,não
+O23,Infecções do trato geniturinário na gravidez,XV,não
+O24,Diabetes mellitus na gravidez,XV,não
+O25,Desnutrição na gravidez,XV,não
+O26,Assistência materna por outras complicações ligadas predominantemente a gravidez,XV,não
+O28,"Achados anormais do rastreamento [""screening""] antenatal da mãe",XV,não
+O29,Complicações de anestesia administrada durante a gravidez,XV,não
+O30,Gestação múltipla,XV,não
+O31,Complicações específicas de gestação múltipla,XV,não
+O32,"Assistência prestada à mãe por motivo de apresentação anormal, conhecida ou suspeitada, do feto",XV,não
+O33,Assistência prestada à mãe por uma desproporção conhecida ou suspeita,XV,não
+O34,"Assistência prestada à mãe por anormalidade, conhecida ou suspeita, dos órgãos pélvicos maternos",XV,não
+O35,"Assistência prestada à mãe por anormalidade e lesão fetais, conhecidas ou suspeitadas",XV,não
+O36,Assistência prestada à mãe por outros problemas fetais conhecidos ou suspeitados,XV,não
+O40,Polihidrâmnio,XV,não
+O41,Outros transtornos das membranas e do líquido amniótico,XV,não
+O42,Ruptura prematura de membranas,XV,não
+O43,Transtornos da placenta,XV,não
+O44,Placenta prévia,XV,não
+O45,Descolamento prematuro da placenta [abruptio placentae],XV,não
+O46,Hemorragia anteparto não classificada em outra parte,XV,não
+O47,Falso trabalho de parto,XV,não
+O48,Gravidez prolongada,XV,não
+O60,Parto pré-termo,XV,não
+O61,Falha na indução do trabalho de parto,XV,não
+O62,Anormalidades da contração uterina,XV,não
+O63,Trabalho de parto prolongado,XV,não
+O64,Obstrução do trabalho de parto devida à má-posição ou má-apresentação do feto,XV,não
+O65,Obstrução do trabalho de parto devida a anormalidade pélvica da mãe,XV,não
+O66,Outras formas de obstrução do trabalho de parto,XV,não
+O67,Trabalho de parto e parto complicados por hemorragia intraparto não classificados em outra parte,XV,não
+O68,Trabalho de parto e parto complicados por sofrimento fetal,XV,não
+O69,Trabalho de parto e parto complicados por anormalidade do cordão umbilical,XV,não
+O70,Laceração do períneo durante o parto,XV,não
+O71,Outros traumatismos obstétricos,XV,não
+O72,Hemorragia pós-parto,XV,não
+O73,"Retenção da placenta e das membranas, sem hemorragias",XV,não
+O74,"Retenção da placenta e das membranas, sem hemorragias",,não
+O75,Outras complicações do trabalho de parto e do parto não classificadas em outra parte,XV,não
+O80,Parto único espontâneo,XV,não
+O81,Parto único espontâneo,,não
+O82,Parto único por cesariana,XV,não
+O83,Outros tipos de parto único assistido,XV,não
+O84,Parto múltiplo,XV,não
+O85,Infecção puerperal,XV,não
+O86,Outras infecções puerperais,XV,não
+O87,Complicações venosas no puerpério,XV,não
+O88,Embolia de origem obstétrica,XV,não
+O89,Complicações da anestesia administrada durante o puerpério,XV,não
+O90,Complicações do puerpério não classificadas em outra parte,XV,não
+O91,Infecções mamárias associadas ao parto,XV,não
+O92,Outras afecções da mama e da lactação associadas ao parto,XV,não
+O94,"Seqüelas de complicações da gravidez, parto e puerpério",XV,não
+O95,Morte obstétrica de causa não especificada,XV,não
+O96,Morte obstétrica de causa não especificada,,não
+O97,Morte obstétrica de causa não especificada,,não
+O98,"Doenças infecciosas e parasitárias maternas classificáveis em outra parte mas que compliquem a gravidez, o parto e o puerpério",XV,não
+O99,,XV,não
+P00,"Feto e recém-nascido afetados por afecções maternas, não obrigatoriamente relacionadas com a gravidez atual",XVI,não
+P01,Feto e recém-nascido afetados por complicações maternas da gravidez,XVI,não
+P02,"Feto e recém-nascido afetados por complicações da placenta, do cordão umbilical e das membranas",XVI,não
+P03,Feto e recém-nascido afetados por outras complicações do trabalho de parto e do parto,XVI,não
+P04,Feto e recém-nascido afetados por influências nocivas transmitidas ao feto via placenta ou leite materno,XVI,não
+P05,Crescimento fetal retardado e desnutrição fetal,XVI,não
+P07,Transtornos relacionados com a gestação de curta duração e peso baixo ao nascer não classificados em outra parte,XVI,não
+P08,Transtornos relacionados com a gestação prolongada e peso elevado ao nascer,XVI,não
+P10,Laceração intracraniana e hemorragia devidas a traumatismo de parto,XVI,não
+P11,Outros traumatismos de parto do sistema nervoso central,XVI,não
+P12,Outros traumatismos de parto do sistema nervoso central,,não
+P13,Lesões do esqueleto devidas a traumatismo de parto,XVI,sim
+P14,Lesões ao nascer do sistema nervoso periférico,XVI,não
+P15,Outros traumatismos de parto,XVI,não
+P20,Outros traumatismos de parto,,não
+P21,Outros traumatismos de parto,,não
+P22,Outros traumatismos de parto,,não
+P23,Pneumonia congênita,XVI,não
+P24,Pneumonia congênita,,não
+P25,Pneumonia congênita,,não
+P26,Pneumonia congênita,,não
+P27,Doença respiratória crônica originada no período perinatal,XVI,não
+P28,Doença respiratória crônica originada no período perinatal,,não
+P29,Transtornos cardiovasculares originados no período perinatal,XVI,não
+P35,Transtornos cardiovasculares originados no período perinatal,,não
+P36,Septicemia bacteriana do recém-nascido,XVI,não
+P37,Outras doenças infecciosas e parasitárias congênitas,XVI,não
+P38,Outras doenças infecciosas e parasitárias congênitas,,não
+P39,Outras infecções específicas do período perinatal,XVI,não
+P50,Perda sangüínea fetal,XVI,não
+P52,Hemorragia intracraniana não-traumática do feto e do recém-nascido,XVI,não
+P53,Hemorragia intracraniana não-traumática do feto e do recém-nascido,,não
+P54,Outras hemorragias neonatais,XVI,não
+P55,Doença hemolítica do feto e do recém-nascido,XVI,não
+P56,Hidropsia fetal devida a doença hemolítica,XVI,não
+P57,Kernicterus,XVI,não
+P58,Kernicterus,,não
+P59,Kernicterus,,não
+P60,Kernicterus,,não
+P61,Outros transtornos hematológicos perinatais,XVI,não
+P70,Transtornos transitórios do metabolismo dos carboidratos específicos do feto e do recém-nascido,XVI,não
+P71,Transtornos transitórios do metabolismo dos carboidratos específicos do feto e do recém-nascido,,não
+P72,Outros transtornos endócrinos transitórios do período neonatal,XVI,não
+P74,Outros transtornos endócrinos transitórios do período neonatal,,não
+P76,Outros transtornos endócrinos transitórios do período neonatal,,não
+P77,Outros transtornos endócrinos transitórios do período neonatal,,não
+P78,Outros transtornos do aparelho digestivo do período perinatal,XVI,não
+P81,Outros transtornos do aparelho digestivo do período perinatal,,não
+P83,Outras afecções comprometendo o tegumento específicas do feto e do recém-nascido,XVI,não
+P90,Outras afecções comprometendo o tegumento específicas do feto e do recém-nascido,,não
+P91,Outros distúrbios da função cerebral do recém-nascido,XVI,não
+P92,Problemas de alimentação do recém-nascido,XVI,não
+P94,Problemas de alimentação do recém-nascido,,não
+P95,Morte fetal de causa não especificada,XVI,não
+P96,,XVI,não
+Q00,Anencefalia e malformações similares,XVII,não
+Q01,Encefalocele,XVII,não
+Q02,Microcefalia,XVII,não
+Q03,Hidrocefalia congênita,XVII,não
+Q04,Outras malformações congênitas do cérebro,XVII,não
+Q05,Espinha bífida,XVII,não
+Q06,Outras malformações congênitas da medula espinhal,XVII,não
+Q07,Outras malformações congênitas do sistema nervoso,XVII,não
+Q10,"Malformações congênitas das pálpebras, do aparelho lacrimal e da órbita",XVII,não
+Q11,"Anoftalmia, microftalmia e macroftalmia",XVII,não
+Q12,Malformações congênitas do cristalino,XVII,não
+Q13,Malformações congênitas da câmara anterior do olho,XVII,não
+Q14,Malformações congênitas da câmara posterior do olho,XVII,não
+Q15,Outras malformações congênitas do olho,XVII,não
+Q16,Malformações congênitas do ouvido causando comprometimento da audição,XVII,não
+Q17,Outras malformações congênitas da orelha,XVII,não
+Q18,Outras malformações congênitas da face e do pescoço,XVII,não
+Q20,Malformações congênitas das câmaras e das comunicações cardíacas,XVII,não
+Q21,Malformações congênitas dos septos cardíacos,XVII,não
+Q22,Malformações congênitas das valvas pulmonar e tricúspide,XVII,não
+Q23,Malformações congênitas das valvas aórtica e mitral,XVII,não
+Q24,Outras malformações congênitas do coração,XVII,não
+Q25,Malformações congênitas das grandes artérias,XVII,não
+Q26,Malformações congênitas das grandes veias,XVII,não
+Q27,Outras malformações congênitas do sistema vascular periférico,XVII,não
+Q28,Outras malformações congênitas do aparelho circulatório,XVII,não
+Q30,Malformação congênita do nariz,XVII,não
+Q31,Malformação congênita do nariz,,não
+Q32,Malformações congênitas da traquéia e dos brônquios,XVII,não
+Q33,Malformações congênitas do pulmão,XVII,não
+Q34,Outras malformações congênitas do aparelho respiratório,XVII,não
+Q35,Fenda palatina,XVII,não
+Q36,Fenda labial,XVII,não
+Q37,Fenda labial com fenda palatina,XVII,não
+Q38,"Outras malformações congênitas da língua, da boca e da faringe",XVII,não
+Q39,Malformações congênitas do esôfago,XVII,não
+Q40,Outras malformações congênitas do trato digestivo superior,XVII,não
+Q41,"Ausência, atresia e estenose congênita do intestino delgado",XVII,não
+Q42,"Ausência, atresia e estenose congênita do cólon",XVII,não
+Q43,Outras malformações congênitas do intestino,XVII,não
+Q44,"Malformações congênitas da vesícula biliar, das vias biliares e do fígado",XVII,não
+Q45,Outras malformações congênitas do aparelho digestivo,XVII,não
+Q50,"Malformações congênitas dos ovários, das trompas de Falópio e dos ligamentos largos",XVII,não
+Q51,Malformações congênitas do útero e do colo do útero,XVII,não
+Q52,Outras malformações congênitas dos órgãos genitais femininos,XVII,não
+Q53,Testículo não-descido,XVII,não
+Q54,Hipospádias,XVII,não
+Q55,Outras malformações congênitas dos órgãos genitais masculinos,XVII,não
+Q56,Sexo indeterminado e pseudo-hermafroditismo,XVII,não
+Q60,Agenesia renal e outros defeitos de redução do rim,XVII,não
+Q61,Doenças císticas do rim,XVII,não
+Q62,Anomalias congênitas obstrutivas da pelve renal e malformações congênitas do ureter,XVII,não
+Q63,Outras malformações congênitas do rim,XVII,não
+Q64,Outras malformações congênitas do aparelho urinário,XVII,não
+Q65,Malformações congênitas do quadril,XVII,sim
+Q66,Deformidades congênitas do pé,XVII,sim
+Q67,"Deformidades osteomusculares congênitas da cabeça, da face, da coluna e do tórax",XVII,sim
+Q68,Outras deformidades osteomusculares congênitas,XVII,sim
+Q69,Polidactilia,XVII,sim
+Q70,Sindactilia,XVII,sim
+Q71,"Defeitos, por redução, do membro superior",XVII,sim
+Q72,"Defeitos, por redução, do membro inferior",XVII,sim
+Q73,Defeitos por redução de membro não especificado,XVII,sim
+Q74,Outras malformações congênitas dos membros,XVII,sim
+Q75,Outras malformações congênitas dos ossos do crânio e da face,XVII,não
+Q76,Malformações congênitas da coluna vertebral e dos ossos do tórax,XVII,sim
+Q77,Osteocondrodisplasia com anomalias de crescimento dos ossos longos e da coluna vertebral,XVII,sim
+Q78,Outras osteocondrodisplasias,XVII,sim
+Q79,Malformações congênitas do sistema osteomuscular não classificadas em outra parte,XVII,sim
+Q80,Ictiose congênita,XVII,não
+Q81,Epidermólise bolhosa,XVII,não
+Q82,Outras malformações congênitas da pele,XVII,não
+Q83,Malformações congênitas da mama,XVII,não
+Q84,Outras malformações congênitas do tegumento,XVII,não
+Q85,Facomatoses não classificadas em outra parte,XVII,não
+Q86,"Síndromes com malformações congênitas devidas a causas exógenas conhecidas, não classificadas em outra parte",XVII,não
+Q87,Outras síndromes com malformações congênitas que acometem múltiplos sistemas,XVII,não
+Q89,Outras malformações congênitas não classificadas em outra parte,XVII,não
+Q90,Síndrome de Down,XVII,não
+Q91,Síndrome de Edwards e síndrome de Patau,XVII,não
+Q92,Síndrome de Edwards e síndrome de Patau,,não
+Q93,"Monossomias e deleções dos autossomos, não classificadas em outra parte",XVII,não
+Q95,"Rearranjos equilibrados e marcadores estruturais, não classificados em outra parte",XVII,não
+Q96,Síndrome de Turner,XVII,não
+Q97,Síndrome de Turner,,não
+Q98,Síndrome de Turner,,não
+Q99,,XVII,não
+R00,Anormalidades do batimento cardíaco,XVIII,não
+R01,Sopros e outros ruídos cardíacos,XVIII,não
+R02,Gangrena não classificada em outra parte,XVIII,não
+R03,Valor anormal da pressão arterial sem diagnóstico,XVIII,não
+R04,Hemorragia das vias respiratórias,XVIII,não
+R05,Tosse,XVIII,não
+R06,Anormalidades da respiração,XVIII,não
+R07,Dor de garganta e no peito,XVIII,não
+R09,Outros sintomas e sinais relativos aos aparelhos circulatório e respiratório,XVIII,não
+R10,Dor abdominal e pélvica,XVIII,não
+R11,Náusea e vômitos,XVIII,não
+R12,Pirose,XVIII,não
+R13,Disfagia,XVIII,não
+R14,Disfagia,,não
+R15,Incontinência fecal,XVIII,não
+R16,Hepatomegalia e esplenomegalia não classificadas em outra parte,XVIII,não
+R17,Icterícia não especificada,XVIII,não
+R18,Ascite,XVIII,não
+R19,Outros sintomas e sinais relativos ao aparelho digestivo e ao abdome,XVIII,não
+R20,Distúrbios da sensibilidade cutânea,XVIII,não
+R21,Eritema e outras erupções cutâneas não especificadas,XVIII,não
+R22,"Tumefação, massa ou tumoração localizadas da pele e do tecido subcutâneo",XVIII,não
+R23,Outras alterações cutâneas,XVIII,não
+R25,Movimentos involuntários anormais,XVIII,não
+R26,Anormalidades da marcha e da mobilidade,XVIII,não
+R27,Outros distúrbios da coordenação,XVIII,não
+R29,Outros sintomas e sinais relativos aos sistemas nervoso e osteomuscular,XVIII,não
+R30,Dor associada à micção,XVIII,não
+R31,Hematúria não especificada,XVIII,não
+R32,Incontinência urinária não especificada,XVIII,não
+R33,Retenção urinária,XVIII,não
+R34,Anúria e oligúria,XVIII,não
+R35,Poliúria,XVIII,não
+R36,Poliúria,,não
+R39,Outros sintomas e sinais relativos ao aparelho urinário,XVIII,não
+R40,"Sonolência, estupor e coma",XVIII,não
+R41,Outros sintomas e sinais relativos à função cognitiva e à consciência,XVIII,não
+R42,Tontura e instabilidade,XVIII,não
+R43,Distúrbios do olfato e do paladar,XVIII,não
+R44,Outros sintomas e sinais relativos às sensações e às percepções gerais,XVIII,não
+R45,Sintomas e sinais relativos ao estado emocional,XVIII,não
+R46,Sintomas e sinais relativos à aparência e ao comportamento,XVIII,não
+R47,Distúrbios da fala não classificados em outra parte,XVIII,não
+R48,"Dislexia e outras disfunções simbólicas, não classificadas em outra parte",XVIII,não
+R49,,XVIII,não
+R50,,XVIII,não
+R51,,XVIII,não
+R52,,XVIII,não
+R53,,XVIII,não
+R54,,XVIII,não
+R55,,XVIII,não
+R56,,XVIII,não
+R57,,XVIII,não
+R58,,XVIII,não
+R59,,XVIII,não
+R60,,XVIII,não
+R61,,XVIII,não
+R62,,XVIII,não
+R63,,XVIII,não
+R64,,XVIII,não
+R68,,XVIII,não
+R69,,XVIII,não
+R71,,,não
+R72,,,não
+R73,,XVIII,não
+R74,,XVIII,não
+R75,,XVIII,não
+R76,,,não
+R78,,,não
+R79,,,não
+R80,,XVIII,não
+R81,,XVIII,não
+R82,,,não
+R83,,,não
+R84,,XVIII,não
+R85,,,não
+R86,,,não
+R89,,,não
+R90,,XVIII,não
+R91,,XVIII,não
+R92,,XVIII,não
+R93,,XVIII,não
+R94,,,não
+S00,Traumatismo superficial da cabeça,XIX,não
+S01,Ferimento da cabeça,XIX,não
+S02,Fratura do crânio e dos ossos da face,XIX,não
+S03,"Luxação, entorse ou distensão das articulações e dos ligamentos da cabeça",XIX,não
+S04,Traumatismo dos nervos cranianos,XIX,não
+S05,Traumatismo do olho e da órbita ocular,XIX,não
+S06,Traumatismo intracraniano,XIX,não
+S07,Lesões por esmagamento da cabeça,XIX,não
+S08,Amputação traumática de parte da cabeça,XIX,não
+S09,Outros traumatismos da cabeça e os não especificados,XIX,não
+S10,Traumatismo superficial do pescoço,XIX,não
+S11,Ferimento do pescoço,XIX,não
+S12,Fratura do pescoço,XIX,sim
+S13,"Luxação, entorse ou distensão das articulações e dos ligamentos do pescoço",XIX,sim
+S14,Traumatismo de nervos e da medula espinhal ao nível cervical,XIX,sim
+S15,Traumatismo dos vasos sangüíneos ao nível do pescoço,XIX,sim
+S16,Traumatismo de tendões e de músculos do pescoço,XIX,sim
+S17,Lesões por esmagamento do pescoço,XIX,sim
+S18,Amputação traumática ao nível do pescoço,XIX,sim
+S19,Outros traumatismos do pescoço e os não especificados,XIX,sim
+S20,Traumatismo superficial do tórax,XIX,não
+S21,Ferimento do tórax,XIX,não
+S22,"Fratura de costela(s), esterno e coluna torácica",XIX,não
+S23,"Luxação, entorse e distensão de articulações e dos ligamentos do tórax",XIX,não
+S24,Traumatismos de nervos e da medula espinhal ao nível do tórax,XIX,não
+S25,Traumatismo de vasos sangüíneos do tórax,XIX,não
+S26,Traumatismo do coração,XIX,não
+S27,Traumatismo de outros órgãos intratorácicos e dos não especificados,XIX,não
+S28,Lesão por esmagamento do tórax e amputação traumática de parte do tórax,XIX,não
+S29,Outros traumatismos do tórax e os não especificados,XIX,não
+S30,"Traumatismo superficial do abdome, do dorso e da pelve",XIX,não
+S31,"Ferimento do abdome, do dorso e da pelve",XIX,não
+S32,Fratura da coluna lombar e da pelve,XIX,sim
+S33,"Luxação, entorse ou distensão das articulações e dos ligamentos da coluna lombar e da pelve",XIX,sim
+S34,"Traumatismo dos nervos e da medula lombar ao nível do abdome, do dorso e da pelve",XIX,não
+S35,"Traumatismo de vasos sangüíneos ao nível do abdome, do dorso e da pelve",XIX,não
+S36,Traumatismo de órgãos intra-abdominais,XIX,não
+S37,Traumatismo do aparelho urinário e de órgãos pélvicos,XIX,não
+S38,"Lesão por esmagamento e amputação traumática de parte do abdome, do dorso e da pelve",XIX,não
+S39,"Outros traumatismos e os não especificados do abdome, do dorso e da pelve",XIX,não
+S40,Traumatismo superficial do ombro e do braço,XIX,não
+S41,Ferimento do ombro e do braço,XIX,não
+S42,Fratura do ombro e do braço,XIX,sim
+S43,"Luxação, entorse e distensão das articulações e dos ligamentos da cintura escapular",XIX,sim
+S44,Traumatismo de nervos ao nível do ombro e do braço,XIX,não
+S45,Traumatismo dos vasos sangüíneos ao nível do ombro e do braço,XIX,não
+S46,Traumatismo de tendão e músculo ao nível do ombro e do braço,XIX,sim
+S47,Lesão por esmagamento do ombro e do braço,XIX,sim
+S48,Amputação traumática do ombro e do braço,XIX,sim
+S49,Outros traumatismos e os não especificados do ombro e do braço,XIX,sim
+S50,Traumatismo superficial do cotovelo e do antebraço,XIX,não
+S51,Ferimento do antebraço,XIX,não
+S52,Fratura do antebraço,XIX,sim
+S53,"Luxação, entorse e distensão das articulações e dos ligamentos do cotovelo",XIX,sim
+S54,Traumatismo de nervos ao nível do antebraço,XIX,não
+S55,Traumatismo de vasos sangüíneos ao nível do antebraço,XIX,não
+S56,Traumatismo do músculo e tendão ao nível do antebraço,XIX,sim
+S57,Lesão por esmagamento do antebraço,XIX,sim
+S58,Amputação traumática do cotovelo e do antebraço,XIX,sim
+S59,Outros traumatismos do antebraço e os não especificados,XIX,sim
+S60,Traumatismo superficial do punho e da mão,XIX,não
+S61,Ferimento do punho e da mão,XIX,não
+S62,Fratura ao nível do punho e da mão,XIX,sim
+S63,"Luxação, entorse e distensão das articulações e dos ligamentos ao nível do punho e da mão",XIX,sim
+S64,Traumatismo de nervos ao nível do punho e da mão,XIX,não
+S65,Traumatismo de vasos sangüíneos ao nível do punho e da mão,XIX,não
+S66,Traumatismo de músculo e tendão ao nível do punho e da mão,XIX,sim
+S67,Lesão por esmagamento do punho e da mão,XIX,sim
+S68,Amputação traumática ao nível do punho e da mão,XIX,sim
+S69,Outros traumatismos e os não especificados do punho e da mão,XIX,sim
+S70,Traumatismo superficial do quadril e da coxa,XIX,não
+S71,Ferimento do quadril e da coxa,XIX,não
+S72,Fratura do fêmur,XIX,sim
+S73,"Luxação, entorse e distensão da articulação e dos ligamentos do quadril",XIX,sim
+S74,Traumatismo de nervos ao nível do quadril e da coxa,XIX,sim
+S75,Traumatismo de vasos sangüíneos ao nível do quadril e da coxa,XIX,não
+S76,Traumatismo de músculo e de tendão ao nível do quadril e da coxa,XIX,sim
+S77,Lesão por esmagamento do quadril e da coxa,XIX,sim
+S78,Amputação traumática do quadril e da coxa,XIX,sim
+S79,Outros traumatismos e os não especificados do quadril e da coxa,XIX,sim
+S80,Traumatismo superficial da perna,XIX,não
+S81,Ferimento da perna,XIX,não
+S82,"Fratura da perna, incluindo tornozelo",XIX,sim
+S83,"Luxação, entorse e distensão das articulações e dos ligamentos do joelho",XIX,sim
+S84,Traumatismo de nervos periféricos da perna,XIX,não
+S85,Traumatismo de vasos sangüíneos da perna,XIX,não
+S86,Traumatismos de músculo e de tendão ao nível da perna,XIX,não
+S87,Traumatismo por esmagamento da perna,XIX,sim
+S88,Amputação traumática da perna,XIX,sim
+S89,Outros traumatismos e os não especificados da perna,XIX,sim
+S90,Traumatismo superficial do tornozelo e do pé,XIX,não
+S91,Ferimentos do tornozelo e do pé,XIX,não
+S92,Fratura do pé (exceto do tornozelo),XIX,sim
+S93,"Luxação, entorse e distensão das articulações e dos ligamentos ao nível do tornozelo e do pé",XIX,sim
+S94,Traumatismo dos nervos ao nível do tornozelo e do pé,XIX,não
+S95,Traumatismo de vasos sangüíneos ao nível do tornozelo e do pé,XIX,não
+S96,Traumatismos do músculo e tendão ao nível do tornozelo e do pé,XIX,sim
+S97,Lesão por esmagamento do tornozelo e do pé,XIX,sim
+S98,Amputação traumática do tornozelo e do pé,XIX,sim
+S99,Outros traumatismos e os não especificados do tornozelo e do pé,XIX,sim
+T00,Traumatismos superficiais envolvendo múltiplas regiões do corpo,XIX,não
+T01,Ferimentos envolvendo múltiplas regiões do corpo,XIX,não
+T02,Fraturas envolvendo múltiplas regiões do corpo,XIX,sim
+T03,"Luxações, entorses e distensões envolvendo regiões múltiplas do corpo",XIX,sim
+T04,Traumatismos por esmagamento envolvendo múltiplas regiões do corpo,XIX,sim
+T05,Amputações traumáticas envolvendo múltiplas regiões do corpo,XIX,sim
+T06,"Outros traumatismos envolvendo regiões múltiplas do corpo, não classificados em outra parte",XIX,sim
+T07,Traumatismos múltiplos não especificados,XIX,sim
+T08,"Fratura da coluna, nível não especificado",XIX,sim
+T09,"Outros traumatismos de coluna e tronco, nível não especificado",XIX,sim
+T10,"Fratura do membro superior, nível não especificado",XIX,sim
+T11,"Outros traumatismos de membro superior, nível não especificado",XIX,sim
+T12,"Fratura do membro inferior, nível não especificado",XIX,sim
+T13,"Outros traumatismos de membro inferior, nível não especificado",XIX,sim
+T14,Traumatismo de região não especificada do corpo,XIX,sim
+T15,Corpo estranho na parte externa do olho,XIX,não
+T16,Corpo estranho no ouvido,XIX,não
+T17,Corpo estranho no trato respiratório,XIX,não
+T18,Corpo estranho no aparelho digestivo,XIX,não
+T19,Corpo estranho no trato geniturinário,XIX,não
+T20,Queimadura e corrosão da cabeça e pescoço,XIX,não
+T21,Queimadura e corrosão do tronco,XIX,não
+T22,"Queimadura e corrosão do ombro e membro superior, exceto punho e mão",XIX,não
+T23,Queimadura e corrosão do punho e da mão,XIX,não
+T24,"Queimadura e corrosão do quadril e membro inferior, exceto tornozelo e do pé",XIX,não
+T25,Queimadura e corrosão do tornozelo e do pé,XIX,não
+T26,Queimadura e corrosão limitadas ao olho e seus anexos,XIX,não
+T27,Queimadura e corrosão do trato respiratório,XIX,não
+T28,Queimadura e corrosão de outros órgãos internos,XIX,não
+T29,Queimaduras e corrosões de múltiplas regiões do corpo,XIX,não
+T30,"Queimadura e corrosão, parte não especificada do corpo",XIX,não
+T31,Queimaduras classificadas segundo a extensão da superfície corporal atingida,XIX,não
+T32,Corrosões classificadas segundo a extensão da superfície corporal atingida,XIX,não
+T33,Corrosões classificadas segundo a extensão da superfície corporal atingida,,não
+T34,Geladura com necrose de tecidos,XIX,não
+T35,Geladura com necrose de tecidos,,não
+T36,Geladura com necrose de tecidos,,não
+T37,Geladura com necrose de tecidos,,não
+T38,"Intoxicação por hormônios, seus substitutos sintéticos e seus antagonistas não classificados em outra parte",XIX,não
+T39,"Intoxicação por hormônios, seus substitutos sintéticos e seus antagonistas não classificados em outra parte",,não
+T40,Intoxicação por narcóticos e psicodislépticos [alucinógenos],XIX,não
+T41,Intoxicação por anestésicos e gases terapêuticos,XIX,não
+T42,"Intoxicação por antiepilépticos, sedativos-hipnóticos e antiparkinsonianos",XIX,não
+T43,Intoxicação por drogas psicotrópicas não classificadas em outra parte,XIX,não
+T44,Intoxicação por drogas que afetam principalmente o sistema nervoso autônomo,XIX,não
+T45,"Intoxicação por substâncias de ação essencialmente sistêmica e substâncias hematológicas, não classificadas em outra parte",XIX,não
+T46,Intoxicação por substâncias que atuam primariamente sobre o aparelho circulatório,XIX,não
+T47,Intoxicação por substâncias que atuam primariamente sobre o aparelho gastrointestinal,XIX,não
+T48,Intoxicação por substâncias que atuam primariamente sobre os músculos lisos e esqueléticos e sobre o aparelho respiratório,XIX,não
+T49,Intoxicação por substâncias que atuam primariamente sobre os músculos lisos e esqueléticos e sobre o aparelho respiratório,,não
+T50,"Intoxicação por diuréticos e outras drogas, medicamentos e substâncias biológicas e as não especificadas",XIX,não
+T51,Efeito tóxico do álcool,XIX,não
+T52,Efeito tóxico de solventes orgânicos,XIX,não
+T53,Efeito tóxico de derivados halogênicos de hidrocarbonetos alifáticos e aromáticos,XIX,não
+T54,Efeito tóxico de corrosivos,XIX,não
+T55,Efeito tóxico de corrosivos,,não
+T56,Efeito tóxico de metais,XIX,não
+T57,Efeito tóxico de metais,,não
+T58,Efeito tóxico de monóxido de carbono,XIX,não
+T59,"Efeito tóxico de outros gases, fumaças e vapores",XIX,não
+T60,Efeito tóxico de pesticidas,XIX,não
+T61,Efeito tóxico de pesticidas,,não
+T62,Efeito tóxico de outras substâncias nocivas ingeridas como alimento,XIX,não
+T63,Efeito tóxico de contato com animais venenosos,XIX,não
+T64,Efeito tóxico da aflatoxina e de outras micotoxinas contaminantes de alimentos,XIX,não
+T65,Efeito tóxico de outras substâncias e as não especificadas,XIX,não
+T66,Efeito tóxico de outras substâncias e as não especificadas,,não
+T67,Efeitos do calor e da luz,XIX,não
+T68,Hipotermia,XIX,não
+T69,Outros efeitos da temperatura reduzida,XIX,não
+T70,Efeitos da pressão atmosférica e da pressão da água,XIX,não
+T71,Asfixia,XIX,não
+T73,Efeitos de outras privações,XIX,não
+T74,Síndromes de maus tratos,XIX,não
+T75,Efeitos de outras causas externas,XIX,não
+T78,Efeitos adversos não classificados em outra parte,XIX,não
+T79,Algumas complicações precoces dos traumatismos não classificadas em outra parte,XIX,não
+T80,"Complicações conseqüentes à infusão, transfusão ou injeção terapêutica",XIX,não
+T81,Complicações de procedimentos não classificadas em outra parte,XIX,não
+T82,"Complicações de dispositivos protéticos, implantes e enxertos cardíacos e vasculares",XIX,não
+T83,"Complicações de dispositivos protéticos, implantes e enxertos geniturinários internos",XIX,não
+T84,"Complicações de dispositivos protéticos, implantes e enxertos ortopédicos internos",XIX,sim
+T85,"Complicações de outros dispositivos protéticos, implantes e enxertos internos",XIX,sim
+T86,Falha e rejeição de órgãos e tecidos transplantados,XIX,não
+T87,Complicações próprias de reimplante e amputação,XIX,sim
+T88,Outras complicações de cuidados médicos e cirúrgicos não classificadas em outra parte,XIX,não
+T90,Seqüelas de traumatismo da cabeça,XIX,não
+T91,Seqüelas de traumatismos do pescoço e do tronco,XIX,não
+T92,Seqüelas de traumatismos do membro superior,XIX,não
+T93,Seqüelas de traumatismos do membro inferior,XIX,não
+T94,Seqüelas de traumatismos envolvendo múltiplas regiões do corpo e as não especificadas,XIX,não
+T95,"Seqüelas de queimaduras, corrosões e geladuras",XIX,não
+T96,,XIX,não
+T97,,XIX,não
+T98,,XIX,não
+V01,,,não
+V02,Pedestre traumatizado em colisão com um veículo a motor de duas ou três rodas,XX,não
+V03,"Pedestre traumatizado em colisão com um automóvel [carro], ""pick up"" ou caminhonete",XX,não
+V04,Pedestre traumatizado em colisão com um veículo de transporte pesado ou com um ônibus,XX,não
+V05,Pedestre traumatizado em colisão com trem [comboio] ou um veículo ferroviário,XX,não
+V06,Pedestre traumatizado em colisão com outro veículo não-motorizado,XX,não
+V09,Pedestre traumatizado em outros acidentes de transporte e em acidentes de transporte não especificados,XX,não
+V10,Pedestre traumatizado em outros acidentes de transporte e em acidentes de transporte não especificados,,não
+V11,Ciclista traumatizado em colisão com outro veículo a pedal,XX,não
+V12,Ciclista traumatizado em colisão com um veículo a motor de duas ou três rodas,XX,não
+V13,"Ciclista traumatizado em colisão com um automóvel, ""pick up"" ou caminhonete",XX,não
+V14,Ciclista traumatizado em colisão com um veículo de transporte pesado ou um ônibus,XX,não
+V15,Ciclista traumatizado em colisão com um veículo de transporte pesado ou um ônibus,,não
+V16,Ciclista traumatizado em colisão com outro veículo não-motorizado,XX,não
+V17,Ciclista traumatizado em colisão com um objeto fixo ou parado,XX,não
+V18,Ciclista traumatizado em um acidente de transporte sem colisão,XX,não
+V19,Ciclista traumatizado em outros acidentes de transporte e em acidentes de transporte não especificados,XX,não
+V20,Motociclista traumatizado em colisão com um pedestre ou um animal,XX,não
+V21,Motociclista traumatizado em colisão com um veículo a pedal,XX,não
+V22,Motociclista traumatizado em colisão com um veículo a motor de duas ou três rodas,XX,não
+V23,"Motociclista traumatizado em colisão com um automóvel [carro], ""pick up"" ou caminhonete",XX,não
+V24,Motociclista traumatizado em colisão com um veículo de transporte pesado ou um ônibus,XX,não
+V25,Motociclista traumatizado em colisão com um trem ou um veículo ferroviário,XX,não
+V26,Motociclista traumatizado em colisão com outro veículo não-motorizado,XX,não
+V27,Motociclista traumatizado em colisão com um objeto fixo ou parado,XX,não
+V28,Motociclista traumatizado em um acidente de transporte sem colisão,XX,não
+V29,Motociclista traumatizado em outros acidentes de transporte e em acidentes de transporte não especificados,XX,não
+V30,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,XX,não
+V32,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V33,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V34,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V35,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V36,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V37,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V38,Ocupante de um triciclo motorizado traumatizado em colisão com um pedestre ou um animal,,não
+V39,Ocupante de um triciclo motorizado traumatizado em outros acidentes de transporte e em acidentes de transporte não especificados,XX,não
+V40,Ocupante de um automóvel [carro] traumatizado em colisão com um pedestre ou um animal,XX,não
+V41,Ocupante de um automóvel [carro] traumatizado em colisão com um pedestre ou um animal,,não
+V42,Ocupante de um automóvel [carro] traumatizado em colisão com outro veículo a motor de duas ou três rodas,XX,não
+V43,"Ocupante de um automóvel [carro] traumatizado em colisão com um automóvel [carro], ""pick up"" ou caminhonete",XX,não
+V44,Ocupante de um automóvel [carro] traumatizado em colisão com um veículo de transporte pesado ou um ônibus,XX,não
+V45,Ocupante de um automóvel [carro] traumatizado em colisão com um veículo de transporte pesado ou um ônibus,,não
+V46,Ocupante de um automóvel [carro] traumatizado em colisão com outro veículo não-motorizado,XX,não
+V47,Ocupante de um automóvel [carro] traumatizado em colisão com um objeto fixo ou parado,XX,não
+V48,Ocupante de um automóvel [carro] traumatizado em um acidente de transporte sem colisão,XX,não
+V49,Ocupante de um automóvel [carro] traumatizado em outro acidentes de transporte e em acidentes de transporte não especificados,XX,não
+V50,Ocupante de um automóvel [carro] traumatizado em outro acidentes de transporte e em acidentes de transporte não especificados,,não
+V51,Ocupante de uma caminhonete traumatizado em colisão com um veículo a pedal,XX,não
+V52,Ocupante de uma caminhonete traumatizado em colisão com um veículo a pedal,,não
+V53,Ocupante de uma caminhonete traumatizado em colisão com um veículo a pedal,,não
+V54,Ocupante de uma caminhonete traumatizado em colisão com um veículo a pedal,,não
+V55,Ocupante de uma caminhonete traumatizado em colisão com um veículo a pedal,,não
+V56,Ocupante de uma caminhonete traumatizado em colisão com outro veículo não-motorizado,XX,não
+V57,Ocupante de uma caminhonete traumatizado em colisão com outro veículo não-motorizado,,não
+V58,Ocupante de uma caminhonete traumatizado em colisão com outro veículo não-motorizado,,não
+V59,Ocupante de uma caminhonete traumatizado em colisão com outro veículo não-motorizado,,não
+V60,Ocupante de um veículo de transporte pesado traumatizado em colisão com um pedestre ou um animal,XX,não
+V61,Ocupante de um veículo de transporte pesado traumatizado em colisão com um pedestre ou um animal,,não
+V62,Ocupante de um veículo de transporte pesado traumatizado em colisão com um pedestre ou um animal,,não
+V63,Ocupante de um veículo de transporte pesado traumatizado em colisão com um pedestre ou um animal,,não
+V64,Ocupante de um veículo de transporte pesado traumatizado em colisão com um outro veículo de transporte pesado ou um ônibus,XX,não
+V65,Ocupante de um veículo de transporte pesado traumatizado em colisão com um outro veículo de transporte pesado ou um ônibus,,não
+V67,Ocupante de um veículo de transporte pesado traumatizado em colisão com um outro veículo de transporte pesado ou um ônibus,,não
+V68,Ocupante de um veículo de transporte pesado traumatizado em um acidente de transporte sem colisão,XX,não
+V69,Ocupante de um veículo de transporte pesado traumatizado em outros acidentes de transporte não especificados,XX,não
+V70,Ocupante de um veículo de transporte pesado traumatizado em outros acidentes de transporte não especificados,,não
+V71,Ocupante de um veículo de transporte pesado traumatizado em outros acidentes de transporte não especificados,,não
+V72,Ocupante de um veículo de transporte pesado traumatizado em outros acidentes de transporte não especificados,,não
+V73,Ocupante de um ônibus traumatizado em colisão com um automóvel [carro] ou uma caminhonete,XX,não
+V74,Ocupante de um ônibus traumatizado em colisão com um automóvel [carro] ou uma caminhonete,,não
+V76,Ocupante de um ônibus traumatizado em colisão com um automóvel [carro] ou uma caminhonete,,não
+V77,Ocupante de um ônibus traumatizado em colisão com um automóvel [carro] ou uma caminhonete,,não
+V78,Ocupante de um ônibus traumatizado em colisão com um automóvel [carro] ou uma caminhonete,,não
+V79,Ocupante de um ônibus traumatizado em colisão com um automóvel [carro] ou uma caminhonete,,não
+V80,Pessoa montada em animal ou ocupante de um veículo a tração animal traumatizado em um acidente de transporte,XX,não
+V81,Pessoa montada em animal ou ocupante de um veículo a tração animal traumatizado em um acidente de transporte,,não
+V82,Ocupante de um bonde [carro elétrico] traumatizado em um acidente de transporte,XX,não
+V83,Ocupante de um bonde [carro elétrico] traumatizado em um acidente de transporte,,não
+V84,Ocupante de um veículo especial a motor de uso essencialmente agrícola traumatizado em um acidente de transporte,XX,não
+V85,Ocupante de um veículo a motor especial de construções traumatizado em um acidente de tansporte,XX,não
+V86,"Ocupante de um veículo especial para qualquer terreno ou de outro veículo a motor projetado essencialmente para uso não em via pública, traumatizado em um acidente de transporte",XX,não
+V87,"Acidente de trânsito de tipo especificado, mas sendo desconhecido o modo de transporte da vítima",XX,não
+V88,"Acidente não-de-trânsito de tipo especificado, mas sendo desconhecido o modo de transporte da vítima",XX,não
+V89,"Acidente com um veículo a motor ou não-motorizado, tipo(s) de veículo(s) não especificado(s)",XX,não
+V90,"Acidente com um veículo a motor ou não-motorizado, tipo(s) de veículo(s) não especificado(s)",,não
+V91,Acidente com embarcação causando outro tipo de traumatismo,XX,não
+V93,"Acidente a bordo de uma embarcação, sem acidente da embarcação e não causando afogamento ou submersão",XX,não
+V94,"Acidente a bordo de uma embarcação, sem acidente da embarcação e não causando afogamento ou submersão",,não
+V95,"Acidente a bordo de uma embarcação, sem acidente da embarcação e não causando afogamento ou submersão",,não
+V96,"Acidente a bordo de uma embarcação, sem acidente da embarcação e não causando afogamento ou submersão",,não
+V97,"Acidente a bordo de uma embarcação, sem acidente da embarcação e não causando afogamento ou submersão",,não
+V98,Outros acidentes de transporte especificados,XX,não
+V99,Acidente de transporte não especificado,XX,não
+W00,Acidente de transporte não especificado,,não
+W01,"Queda no mesmo nível por escorregão, tropeção ou passos em falsos [traspés]",XX,não
+W02,"Queda envolvendo patins de rodas ou para gelo, esqui ou pranchas de rodas",XX,não
+W03,Outras quedas no mesmo nível por colisão com ou empurrão por outra pessoa,XX,não
+W04,Outras quedas no mesmo nível por colisão com ou empurrão por outra pessoa,,não
+W06,Queda de um leito,XX,não
+W07,Queda de um leito,,não
+W08,Queda de outro tipo de mobília,XX,não
+W09,Queda de outro tipo de mobília,,não
+W10,Queda em ou de escadas ou degraus,XX,não
+W11,Queda em ou de escadas de mão,XX,não
+W12,Queda em ou de um andaime,XX,não
+W13,Queda de ou para fora de edifícios ou outras estruturas,XX,não
+W14,Queda de árvore,XX,não
+W15,Queda de penhasco,XX,não
+W16,Queda de penhasco,,não
+W17,Outras quedas de um nível a outro,XX,não
+W18,Outras quedas no mesmo nível,XX,não
+W19,Queda sem especificação,XX,não
+W20,"Impacto causado por objeto lançado, projetado ou em queda",XX,não
+W21,Impacto acidental ativo ou passivo causado por equipamento esportivo,XX,não
+W22,Impacto acidental ativo ou passivo causado por outros objetos,XX,não
+W23,"Apertado, colhido, comprimido ou esmagado dentro de ou entre objetos",XX,não
+W24,"Apertado, colhido, comprimido ou esmagado dentro de ou entre objetos",,não
+W25,Contato com vidro cortante,XX,não
+W26,"Contato com faca, espada e punhal",XX,não
+W27,Contato com ferramentas manuais sem motor,XX,não
+W28,Contato com ferramentas manuais sem motor,,não
+W29,Contato com outros utensílios manuais e aparelhos domésticos equipados com motor,XX,não
+W30,Contato com maquinaria agrícola,XX,não
+W31,Contato com outras máquinas e com as não especificadas,XX,não
+W32,Projétil de revólver,XX,não
+W33,"Rifle, espingarda e armas de fogo de maior tamanho",XX,não
+W34,Projéteis de outras armas de fogo e das não especificadas,XX,não
+W35,Projéteis de outras armas de fogo e das não especificadas,,não
+W36,Projéteis de outras armas de fogo e das não especificadas,,não
+W37,"Explosão ou ruptura de pneumático, tubulação ou mangueira, pressurizados",XX,não
+W38,Explosão ou ruptura de outros aparelhos pressurizados especificados,XX,não
+W39,Queima de fogos de artifício,XX,não
+W40,Explosão de outros materiais,XX,não
+W43,Explosão de outros materiais,,não
+W44,Penetração de corpo estranho no ou através de olho ou orifício natural,XX,não
+W45,Penetração de corpo ou objeto estranho através da pele,XX,não
+W49,Exposição a outras forças mecânicas inanimadas e às não especificadas,XX,não
+W50,"Golpe, pancada, pontapé, mordedura ou escoriação infligidos por outra pessoa",XX,não
+W51,Colisão entre duas pessoas,XX,não
+W52,Colisão entre duas pessoas,,não
+W53,Colisão entre duas pessoas,,não
+W54,Mordedura ou golpe provocado por cão,XX,não
+W55,Mordedura ou golpe provocado por outros animais mamíferos,XX,não
+W56,Contato com animais marinhos,XX,não
+W57,"Mordeduras e picadas de inseto e de outros artrópodes, não-venenosos",XX,não
+W58,Mordedura ou golpe provocado por crocodilo ou aligator,XX,não
+W59,Mordedura ou esmagamento provocado por outros répteis,XX,não
+W60,Contato com espinhos de plantas ou com folhas aguçadas,XX,não
+W64,Exposição a outras forças mecânicas animadas e às não especificadas,XX,não
+W66,Afogamento e submersão consecutiva a queda dentro de uma banheira,XX,não
+W67,Afogamento e submersão consecutiva a queda dentro de uma banheira,,não
+W68,Afogamento e submersão conseqüente a queda dentro de uma piscina,XX,não
+W69,Afogamento e submersão em águas naturais,XX,não
+W70,Afogamento e submersão conseqüentes a queda dentro de águas naturais,XX,não
+W73,Afogamento e submersão conseqüentes a queda dentro de águas naturais,,não
+W74,Afogamento e submersão não especificados,XX,não
+W75,Afogamento e submersão não especificados,,não
+W76,Afogamento e submersão não especificados,,não
+W77,Afogamento e submersão não especificados,,não
+W78,Inalação do conteúdo gástrico,XX,não
+W79,Inalação e ingestão de alimentos causando obstrução do trato respiratório,XX,não
+W80,Inalação e ingestão de outros objetos causando obstrução do trato respiratório,XX,não
+W81,Confinado ou aprisionado em um ambiente pobre em oxigênio,XX,não
+W83,Confinado ou aprisionado em um ambiente pobre em oxigênio,,não
+W84,Confinado ou aprisionado em um ambiente pobre em oxigênio,,não
+W85,Exposição a linhas de transmissão de corrente elétrica,XX,não
+W86,Exposição a outra corrente elétrica especificada,XX,não
+W87,Exposição a corrente elétrica não especificada,XX,não
+W88,Exposição a radiação ionizante,XX,não
+W89,Exposição a radiação ionizante,,não
+W90,Exposição a radiação ionizante,,não
+W91,Exposição a radiação ionizante,,não
+W92,Exposição a radiação ionizante,,não
+W93,Exposição a radiação ionizante,,não
+W94,Exposição a radiação ionizante,,não
+W99,Exposição a radiação ionizante,,não
+X00,Exposição a radiação ionizante,,não
+X01,Exposição a radiação ionizante,,não
+X02,Exposição a fogo controlado em um edifício ou outro tipo de construção,XX,não
+X03,Exposição a fogo controlado fora de um edifício ou de outro tipo de construção,XX,não
+X04,Exposição a combustão de substância muito inflamável,XX,não
+X05,Exposição a combustão de substância muito inflamável,,não
+X08,"Exposição a outro tipo especificado de fumaças, fogo ou chamas",XX,não
+X09,"Exposição a tipo não especificado de fumaças, fogo ou chamas",XX,não
+X10,"Contato com bebidas, alimentos, gordura e óleo de cozinha quentes",XX,não
+X11,"Contato com bebidas, alimentos, gordura e óleo de cozinha quentes",,não
+X12,Contato com outros líquidos quentes,XX,não
+X13,Contato com outros líquidos quentes,,não
+X14,Contato com outros líquidos quentes,,não
+X15,Contato com outros líquidos quentes,,não
+X16,Contato com outros líquidos quentes,,não
+X17,"Contato com motores, máquinas e ferramentos quentes",XX,não
+X18,"Contato com motores, máquinas e ferramentos quentes",,não
+X19,Contato com outras fontes de calor ou com substâncias quentes não especificados,XX,não
+X20,Contato com serpentes e lagartos venenosos,XX,não
+X21,Contato com aranhas venenosas,XX,não
+X22,Contato com escorpiões,XX,não
+X23,"Contato com abelhas, vespas e vespões",XX,não
+X24,"Contato com abelhas, vespas e vespões",,não
+X25,Contato com outros artrópodes venenosos especificados,XX,não
+X26,Contato com animais e plantas marinhos venenosos,XX,não
+X27,Contato com animais e plantas marinhos venenosos,,não
+X29,"Contato com animais ou plantas venenosos, sem especificação",XX,não
+X32,"Contato com animais ou plantas venenosos, sem especificação",,não
+X33,Vítima de raio,XX,não
+X34,Vítima de raio,,não
+X35,Vítima de raio,,não
+X36,"Vítima de avalanche, desabamento de terra e outros movimentos da superfície terrestre",XX,não
+X37,"Vítima de avalanche, desabamento de terra e outros movimentos da superfície terrestre",,não
+X39,Exposição a outras forças da natureza e às não especificadas,XX,não
+X40,"Envenenamento [intoxicação] acidental por e exposição a analgésicos, antipiréticos e anti-reumáticos, não-opiáceos",XX,não
+X41,"Envenenamento [intoxicação] acidental por e exposição a analgésicos, antipiréticos e anti-reumáticos, não-opiáceos",,não
+X42,"Envenenamento [intoxicação] acidental por e exposição a analgésicos, antipiréticos e anti-reumáticos, não-opiáceos",,não
+X43,"Envenenamento [intoxicação] acidental por e exposição a analgésicos, antipiréticos e anti-reumáticos, não-opiáceos",,não
+X44,"Envenenamento [intoxicação] acidental por e exposição a outras drogas, medicamentos e substâncias biológicas não especificadas",XX,não
+X45,"Envenenamento [intoxicação] acidental por e exposição a outras drogas, medicamentos e substâncias biológicas não especificadas",,não
+X46,"Envenenamento [intoxicação] acidental por e exposição a outras drogas, medicamentos e substâncias biológicas não especificadas",,não
+X47,Intoxicação acidental por e exposição a outros gases e vapores,XX,não
+X48,Envenenamento [intoxicação] acidental por e exposição a pesticidas,XX,não
+X49,Envenenamento [intoxicação] acidental por e exposição a outras substâncias químicas nocivas e às não especificadas,XX,não
+X50,Excesso de exercícios e movimentos vigorosos ou repetitivos,XX,não
+X51,Excesso de exercícios e movimentos vigorosos ou repetitivos,,não
+X52,Excesso de exercícios e movimentos vigorosos ou repetitivos,,não
+X54,Excesso de exercícios e movimentos vigorosos ou repetitivos,,não
+X57,Excesso de exercícios e movimentos vigorosos ou repetitivos,,não
+X58,Exposição a outros fatores especificados,XX,não
+X59,Exposição a fatores não especificados,XX,não
+X60,"Auto-intoxicação por e exposição, intencional, a analgésicos, antipiréticos e anti-reumáticos, não-opiáceos",XX,não
+X61,"Auto-intoxicação por e exposição, intencional, a drogas anticonvulsivantes [antiepilépticos] sedativos, hipnóticos, antiparkinsonianos e psicotrópicos não classificados em outra parte",XX,não
+X62,"Auto-intoxicação por e exposição, intencional, a narcóticos e psicodislépticos [alucinógenos] não classificados em outra parte",XX,não
+X63,"Auto-intoxicação por e exposição, intencional, a outras substâncias farmacológicas de ação sobre o sistema nervoso autônomo",XX,não
+X64,"Auto-intoxicação por e exposição, intencional, a outras drogas, medicamentos e substâncias biológicas e às não especificadas",XX,não
+X65,Auto-intoxicação voluntária por álcool,XX,não
+X66,"Auto-intoxicação intencional por solventes orgânicos, hidrocarbonetos halogenados e seus vapores",XX,não
+X67,Auto-intoxicação intencional por outros gases e vapores,XX,não
+X68,Auto-intoxicação intencional por outros gases e vapores,,não
+X69,"Auto-intoxicação por e exposição, intencional, a outros produtos químicos e substâncias nocivas não especificadas",XX,não
+X70,"Lesão autoprovocada intencionalmente por enforcamento, estrangulamento e sufocação",XX,não
+X71,"Lesão autoprovocada intencionalmente por enforcamento, estrangulamento e sufocação",,não
+X72,"Lesão autoprovocada intencionalmente por enforcamento, estrangulamento e sufocação",,não
+X73,"Lesão autoprovocada intencionalmente por enforcamento, estrangulamento e sufocação",,não
+X74,Lesão autoprovocada intencionalmente por disparo de outra arma de fogo e de arma de fogo não especificada,XX,não
+X75,Lesão autoprovocada intencionalmente por disparo de outra arma de fogo e de arma de fogo não especificada,,não
+X76,"Lesão autoprovocada intencionalmente pela fumaça, pelo fogo e por chamas",XX,não
+X77,"Lesão autoprovocada intencionalmente pela fumaça, pelo fogo e por chamas",,não
+X78,Lesão autoprovocada intencionalmente por objeto cortante ou penetrante,XX,não
+X79,Lesão autoprovocada intencionalmente por objeto contundente,XX,não
+X80,Lesão autoprovocada intencionalmente por precipitação de um lugar elevado,XX,não
+X81,Lesão autoprovocada intencionalmente por precipitação ou permanência diante de um objeto em movimento,XX,não
+X82,Lesão autoprovocada intencionalmente por impacto de um veículo a motor,XX,não
+X83,Lesão autoprovocada intencionalmente por outros meios especificados,XX,não
+X84,Lesão autoprovocada intencionalmente por meios não especificados,XX,não
+X85,Lesão autoprovocada intencionalmente por meios não especificados,,não
+X86,Lesão autoprovocada intencionalmente por meios não especificados,,não
+X88,Lesão autoprovocada intencionalmente por meios não especificados,,não
+X89,Lesão autoprovocada intencionalmente por meios não especificados,,não
+X90,Agressão por meio de produtos químicos e substâncias nocivas não especificados,XX,não
+X91,"Agressão por meio de enforcamento, estrangulamento e sufocação",XX,não
+X92,"Agressão por meio de enforcamento, estrangulamento e sufocação",,não
+X93,Agressão por meio de disparo de arma de fogo de mão,XX,não
+X94,"Agressão por meio de disparo de espingarda, carabina ou arma de fogo de maior calibre",XX,não
+X95,Agressão por meio de disparo de outra arma de fogo ou de arma não especificada,XX,não
+X96,Agressão por meio de material explosivo,XX,não
+X97,"Agressão por meio de fumaça, fogo e chamas",XX,não
+X98,"Agressão por meio de vapor de água, gases ou objetos quentes",XX,não
+X99,Agressão por meio de objeto cortante ou penetrante,XX,não
+Y00,Agressão por meio de um objeto contundente,XX,não
+Y01,Agressão por meio de um objeto contundente,,não
+Y02,Agressão por meio de um objeto contundente,,não
+Y03,Agressão por meio de impacto de um veículo a motor,XX,não
+Y04,Agressão por meio de força corporal,XX,não
+Y05,Agressão sexual por meio de força física,XX,não
+Y06,Agressão sexual por meio de força física,,não
+Y07,Outras síndromes de maus tratos,XX,não
+Y08,Agressão por outros meios especificados,XX,não
+Y09,Agressão por meios não especificados,XX,não
+Y10,Agressão por meios não especificados,,não
+Y11,Agressão por meios não especificados,,não
+Y12,Agressão por meios não especificados,,não
+Y13,Agressão por meios não especificados,,não
+Y14,"Envenenamento [intoxicação] por e exposição a outras drogas, medicamentos e substâncias biológicas e as não especificadas, intenção não determinada",XX,não
+Y15,"Envenenamento [intoxicação] por e exposição a outras drogas, medicamentos e substâncias biológicas e as não especificadas, intenção não determinada",,não
+Y16,"Envenenamento [intoxicação] por e exposição a outras drogas, medicamentos e substâncias biológicas e as não especificadas, intenção não determinada",,não
+Y17,"Envenenamento [intoxicação] por e exposição a outros gases e vapores, intenção não determinada",XX,não
+Y18,"Envenenamento [intoxicação] por e exposição a outros gases e vapores, intenção não determinada",,não
+Y19,"Envenenamento [intoxicação] por e exposição a outros produtos químicos e substâncias nocivas e aos não especificados, intenção não determinada",XX,não
+Y20,"Enforcamento, estrangulamento e sufocação, intenção não determinada",XX,não
+Y21,"Enforcamento, estrangulamento e sufocação, intenção não determinada",,não
+Y22,"Disparo de pistola, intenção não determinada",XX,não
+Y23,"Disparo de fuzil, carabina e arma de fogo de maior calibre, intenção não determinada",XX,não
+Y24,"Disparo de outra arma de fogo e de arma de fogo não especificada, intenção não determinada",XX,não
+Y25,"Disparo de outra arma de fogo e de arma de fogo não especificada, intenção não determinada",,não
+Y26,"Exposição a fumaça, fogo e chamas, intenção não determinada",XX,não
+Y27,"Exposição a fumaça, fogo e chamas, intenção não determinada",,não
+Y28,"Contato com objeto cortante ou penetrante, intenção não determinada",XX,não
+Y29,"Contato com objeto contundente, intenção não determinada",XX,não
+Y30,"Queda, salto ou empurrado de um lugar elevado, intenção não determinada",XX,não
+Y31,"Queda, permanência ou corrida diante de um objeto em movimento, intenção não determinada",XX,não
+Y32,"Impacto de um veículo a motor, intenção não determinada",XX,não
+Y33,"Impacto de um veículo a motor, intenção não determinada",,não
+Y34,"Impacto de um veículo a motor, intenção não determinada",,não
+Y35,"Impacto de um veículo a motor, intenção não determinada",,não
+Y40,"Impacto de um veículo a motor, intenção não determinada",,não
+Y41,"Impacto de um veículo a motor, intenção não determinada",,não
+Y42,"Hormônios e seus substitutos sintéticos e antagonistas, não classificados em outra parte",XX,não
+Y43,Substâncias de ação primariamente sistêmica,XX,não
+Y44,Substâncias farmacológicas que atuam primariamente sobre os constituintes do sangue,XX,não
+Y45,Substâncias farmacológicas que atuam primariamente sobre os constituintes do sangue,,não
+Y46,Drogas anticonvulsivantes (anti-epilépticas) e antiparkinsonianas,XX,não
+Y47,"Sedativos, hipnóticos e tranquilizantes [ansiolíticos]",XX,não
+Y48,"Sedativos, hipnóticos e tranquilizantes [ansiolíticos]",,não
+Y49,"Substâncias psicotrópicas, não classificadas em outra parte",XX,não
+Y50,"Substâncias psicotrópicas, não classificadas em outra parte",,não
+Y51,Drogas que atuam primariamente sobre o sistema nervoso autônomo,XX,não
+Y52,Drogas que atuam primariamente sobre o sistema nervoso autônomo,,não
+Y53,Substâncias que atuam primariamente sobre o aparelho gastrointestinal,XX,não
+Y54,Substâncias que atuam primariamente sobre o aparelho gastrointestinal,,não
+Y55,Substâncias que atuam primariamente sobre o aparelho gastrointestinal,,não
+Y56,Substâncias que atuam primariamente sobre o aparelho gastrointestinal,,não
+Y57,Outras drogas e medicamentos e as não especificadas,XX,não
+Y58,Outras drogas e medicamentos e as não especificadas,,não
+Y59,Outras vacinas e substâncias biológicas e as não especificadas,XX,não
+Y60,"Corte, punção, perfuração ou hemorragia acidentais durante a prestação de cuidados médicos ou cirúrgicos",XX,não
+Y61,Objeto estranho deixado acidentalmente no corpo durante a prestação de cuidados cirúrgicos e médicos,XX,não
+Y62,Assepsia insuficiente durante a prestação de cuidados cirúrgicos e médicos,XX,não
+Y63,Assepsia insuficiente durante a prestação de cuidados cirúrgicos e médicos,,não
+Y64,Assepsia insuficiente durante a prestação de cuidados cirúrgicos e médicos,,não
+Y65,Outros acidentes durante a prestação de cuidados médicos e cirúrgicos,XX,não
+Y66,Outros acidentes durante a prestação de cuidados médicos e cirúrgicos,,não
+Y69,Outros acidentes durante a prestação de cuidados médicos e cirúrgicos,,não
+Y70,Outros acidentes durante a prestação de cuidados médicos e cirúrgicos,,não
+Y71,"Dispositivos (aparelhos) cardiovasculares, associados a incidentes adversos",XX,não
+Y72,"Dispositivos (aparelhos) cardiovasculares, associados a incidentes adversos",,não
+Y73,"Dispositivos (aparelhos) usados em gastroenterologia e em urologia, associados a incidentes adversos",XX,não
+Y74,"Dispositivos (aparelhos) gerais de uso hospitalar ou pessoal, associados a incidentes adversos",XX,não
+Y75,"Dispositivos (aparelhos) gerais de uso hospitalar ou pessoal, associados a incidentes adversos",,não
+Y76,"Dispositivos (aparelhos) gerais de uso hospitalar ou pessoal, associados a incidentes adversos",,não
+Y77,"Dispositivos (aparelhos) utilizados em oftalmologia, associados a incidentes adversos",XX,não
+Y79,"Dispositivos (aparelhos) ortopédicos, associado a incidentes adversos",XX,sim
+Y80,"Dispositivos (aparelhos) ortopédicos, associado a incidentes adversos",,não
+Y81,"Dispositivos (aparelhos) utilizados em cirurgia geral ou cirurgia plástica, associados a incidente adversos",XX,não
+Y82,"Dispositivos (aparelhos) utilizados em cirurgia geral ou cirurgia plástica, associados a incidente adversos",,não
+Y83,"Reação anormal em paciente ou complicação tardia, causadas por intervenção cirúrgica e por outros atos cirúrgicos, sem menção de acidente durante a intervenção",XX,não
+Y84,"Reação anormal em paciente ou complicação tardia, causadas por outros procedimentos médicos, sem menção de acidente durante o procedimento",XX,não
+Y85,Seqüelas de acidentes de transporte,XX,não
+Y86,Seqüelas de outros acidentes,XX,não
+Y87,"Seqüelas de uma lesão autoprovocada intencionalmente, de agressão ou de um fato cuja intenção é indeterminada",XX,não
+Y88,Seqüelas de cuidado médico ou cirúrgico considerados como uma causa externa,XX,não
+Y89,Seqüelas de outras causas externas,XX,não
+Y90,Evidência de alcoolismo determinada por taxas de alcoolemia,XX,não
+Y91,Evidência de alcoolismo determinada pelo nível da intoxicação,XX,não
+Y95,Evidência de alcoolismo determinada pelo nível da intoxicação,,não
+Y96,Circunstância relativa às condições de trabalho,XX,não
+Y97,Circunstância relativa às condições de trabalho,,não
+Y98,,XX,não
+Z00,Exame geral e investigação de pessoas sem queixas ou diagnóstico relatado,XXI,não
+Z01,Outros exames e investigações especiais de pessoas sem queixa ou diagnóstico relatado,XXI,não
+Z02,Exame médico e consulta com finalidades administrativas,XXI,não
+Z03,Observação e avaliação médica por doenças e afecções suspeitas,XXI,não
+Z04,Exame e observação por outras razões,XXI,não
+Z08,Exame de seguimento após tratamento por neoplasia maligna,XXI,não
+Z09,Exame de seguimento após tratamento de outras afecções que não neoplasias malignas,XXI,não
+Z10,"Exame geral de rotina (""check up"") de uma subpopulação definida",XXI,não
+Z11,"Exame geral de rotina (""check up"") de uma subpopulação definida",,não
+Z12,"Exame especial de rastreamento (""screening"") de neoplasias",XXI,não
+Z13,"Exame especial de rastreamento (""screening"") de outros transtornos e doenças",XXI,não
+Z20,Contato com e exposição a doenças transmissíveis,XXI,não
+Z21,Estado de infecção assintomática pelo vírus da imunodeficiência humana [HIV],XXI,não
+Z22,Portador de doença infecciosa,XXI,não
+Z23,Portador de doença infecciosa,,não
+Z24,Portador de doença infecciosa,,não
+Z25,Portador de doença infecciosa,,não
+Z26,Portador de doença infecciosa,,não
+Z27,Portador de doença infecciosa,,não
+Z28,Portador de doença infecciosa,,não
+Z29,Necessidade de outras medidas profiláticas,XXI,não
+Z30,Anticoncepção,XXI,não
+Z31,Medidas de procriação,XXI,não
+Z32,Exame ou teste de gravidez,XXI,não
+Z33,Gravidez como achado casual,XXI,não
+Z34,Supervisão de gravidez normal,XXI,não
+Z35,Supervisão de gravidez de alto risco,XXI,não
+Z36,"Rastreamento (""screening"") pré-natal",XXI,não
+Z37,Resultado do parto,XXI,não
+Z38,Nascidos vivos [nado-vivos] segundo o local de nascimento,XXI,não
+Z39,Assistência e exame pós-natal,XXI,não
+Z40,Cirurgia profilática,XXI,não
+Z41,Procedimentos para outros propósitos exceto cuidados de saúde,XXI,não
+Z42,Seguimento envolvendo cirurgia plástica,XXI,não
+Z43,Atenção a orifícios artificiais,XXI,não
+Z44,Colocação e ajustamento de aparelhos de prótese externa,XXI,não
+Z45,Ajustamento e manuseio de dispositivo implantado,XXI,não
+Z46,Colocação e ajustamento de outros aparelhos,XXI,não
+Z47,Outros cuidados de seguimento ortopédico,XXI,não
+Z48,Outro seguimento cirúrgico,XXI,não
+Z49,Cuidados envolvendo diálise,XXI,não
+Z50,Cuidados envolvendo o uso de procedimentos de reabilitação,XXI,não
+Z51,Outros cuidados médicos,XXI,não
+Z52,Doadores de órgãos e tecidos,XXI,não
+Z53,Pessoas em contato com serviços de saúde para procedimentos específicos não realizados,XXI,não
+Z54,Convalescença,XXI,não
+Z55,Problemas relacionados com a educação e com a alfabetização,XXI,não
+Z56,Problemas relacionados com o emprego e com o desemprego,XXI,não
+Z57,Exposição ocupacional a fatores de risco,XXI,não
+Z58,Problemas relacionados com o ambiente físico,XXI,não
+Z59,Problemas relacionados com a habitação e com as condições econômicas,XXI,não
+Z60,Problemas relacionados com o meio social,XXI,não
+Z61,Problemas relacionados com eventos negativos de vida na infância,XXI,não
+Z62,Outros problemas relacionados com a educação da criança,XXI,não
+Z63,"Outros problemas relacionados com o grupo primário de apoio, inclusive com a situação familiar",XXI,não
+Z64,Problemas relacionados com algumas outras circuntâncias psicossociais,XXI,não
+Z65,Problemas relacionados com outras circunstâncias psicossociais,XXI,não
+Z70,Problemas relacionados com outras circunstâncias psicossociais,,não
+Z71,Problemas relacionados com outras circunstâncias psicossociais,,não
+Z72,Problemas relacionados com o estilo de vida,XXI,não
+Z73,Problemas relacionados com a organização de seu modo de vida,XXI,não
+Z74,Problemas relacionados com a dependência de uma pessoa que oferece cuidados de saúde,XXI,não
+Z75,Problemas relacionados com as facilidades médicas e outros cuidados de saúde,XXI,não
+Z76,Pessoas em contato com os serviços de saúde em outras circunstâncias,XXI,não
+Z80,História familiar de neoplasia maligna,XXI,não
+Z81,História familiar de transtornos mentais e comportamentais,XXI,não
+Z82,História familiar de algumas incapacidades e doenças crônicas que conduzem a incapacitação,XXI,não
+Z83,História familiar de outros transtornos específicos,XXI,não
+Z84,História familiar de outras afecções,XXI,não
+Z85,História pessoal de neoplasia maligna,XXI,não
+Z86,História pessoal de algumas outras doenças,XXI,não
+Z87,História pessoal de outras doenças e afecções,XXI,não
+Z88,"História pessoal de alergia a drogas, medicamentos e a substâncias biológicas",XXI,não
+Z89,Ausência adquirida de membros,XXI,não
+Z90,Ausência adquirida de órgãos não classificados em outra parte,XXI,não
+Z91,"História pessoal de fatores de risco, não classificados em outra parte",XXI,não
+Z92,História pessoal de tratamento médico,XXI,não
+Z93,Orifícios artificiais,XXI,não
+Z94,Órgãos e tecidos transplantados,XXI,não
+Z95,Presença de implantes e enxertos cardíacos e vasculares,XXI,não
+Z96,Presença de outros implantes funcionais,XXI,não
+Z97,Presença de outros dispositivos protéticos,XXI,não
+Z98,Outros estados pós-cirúrgicos,XXI,não
+Z99,"Dependência de máquinas e dispositivos capacitantes, não classificados em outra parte",XXI,não
